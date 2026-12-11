@@ -1,0 +1,26 @@
+{
+  "name": "Vishal John Varghese",
+  "title": "Platform / Backend Engineer",
+  "years": 5,
+  "summary": "Backend and platform engineer: Python/Java services, Kubernetes, distributed control planes, enterprise networking.",
+  "core": {
+    "kubernetes": 10, "docker": 6, "python": 9, "java": 6, "golang": 3, "typescript": 4,
+    "platform": 9, "infrastructure": 8, "distributed": 7, "microservices": 6, "rest api": 6,
+    "networking": 7, "tcp": 4, "tls": 4, "dns": 4, "load balanc": 5, "high availab": 4,
+    "linux": 5, "ci/cd": 4, "terraform": 3, "postgres": 4, "mongodb": 3, "redis": 2,
+    "observability": 3, "prometheus": 3, "grafana": 3, "ansible": 2, "helm": 4,
+    "site reliability": 5, "sre": 5, "control plane": 5, "api gateway": 3, "grpc": 3,
+    "llm": 3, "ai": 2, "rag": 2, "vector database": 2
+  },
+  "title_boost": {
+    "platform engineer": 14, "infrastructure engineer": 13, "backend engineer": 12,
+    "site reliability": 12, "sre": 11, "devops": 10, "software engineer": 7,
+    "cloud engineer": 8, "solutions engineer": 7, "systems engineer": 9,
+    "ai platform": 8, "data platform": 6, "staff engineer": 6, "principal": 3
+  },
+  "title_block": ["intern", "internship", "fresher", "graduate program", "sales", "account executive",
+                  "recruiter", "marketing", "designer", "data entry", "customer support", "nurse", "driver"],
+  "locations": {"bangalore": 12, "bengaluru": 12, "remote": 6, "india": 5, "hybrid": 2,
+                "uae": 3, "dubai": 3, "abu dhabi": 3, "saudi": 2, "riyadh": 2,
+                "europe": 2, "berlin": 2, "amsterdam": 3, "london": 2, "paris": 1}
+}

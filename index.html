@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Jobs for Vishal — platform &amp; backend engineering</title>
+<meta name="description" content="A daily-refreshed job board for a platform/backend engineer: Python, Kubernetes, distributed systems, enterprise networking.">
+<meta name="theme-color" content="#0A66C2">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="bar-in">
+    <a class="logo" href="#"><span class="mark">V</span><span class="word">Jobs<b>In</b></span></a>
+    <form class="searchwrap" id="searchForm" role="search">
+      <label class="sfield">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5 21 21"/></svg>
+        <input id="q" placeholder="Search title, company, skill" aria-label="Search jobs" autocomplete="off">
+      </label>
+      <label class="sfield loc">
+        <svg viewBox="0 0 24 24"><path d="M12 21s7-6.3 7-11a7 7 0 1 0-14 0c0 4.7 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+        <input id="loc" placeholder="Location" aria-label="Location" autocomplete="off">
+      </label>
+    </form>
+    <div class="who" title="Profile">
+      <div class="avatar">VJ</div>
+      <div class="who-txt"><b>Vishal</b><span id="updated">loading…</span></div>
+    </div>
+  </div>
+</header>
+
+<div class="filters">
+  <div class="f-in">
+    <button class="chip on" data-region="all">All</button>
+    <button class="chip" data-region="India">India</button>
+    <button class="chip" data-region="Remote (global)">Remote</button>
+    <button class="chip" data-region="Europe">Europe</button>
+    <button class="chip" data-region="Gulf">Gulf</button>
+    <span class="sep"></span>
+    <select id="seniority" aria-label="Seniority">
+      <option value="all">Any level</option>
+      <option value="senior">Senior and above</option>
+      <option value="lead">Lead / Staff / Principal</option>
+    </select>
+    <select id="fresh" aria-label="Date posted">
+      <option value="all">Any time</option>
+      <option value="1">Past 24 hours</option>
+      <option value="7">Past week</option>
+      <option value="30">Past month</option>
+    </select>
+    <select id="sortby" aria-label="Sort">
+      <option value="score">Best match</option>
+      <option value="new">Newest</option>
+      <option value="company">Company A–Z</option>
+    </select>
+    <span class="count" id="count"></span>
+  </div>
+</div>
+
+<main class="split">
+  <section class="listpane">
+    <div id="list" class="list"></div>
+    <p class="empty" id="empty" hidden>No roles match those filters.</p>
+    <button class="more" id="more" hidden>Show more</button>
+  </section>
+
+  <section class="detailpane" id="detail">
+    <div class="placeholder">
+      <div class="ph-icon">
+        <svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/></svg>
+      </div>
+      <h2>Select a job to see the details</h2>
+      <p>The list is refreshed every morning. Each entry links straight to the company's own posting — no redirect wrappers.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="f-in">
+    <span>Built for Vishal John Varghese · platform &amp; backend engineering</span>
+    <span id="stats"></span>
+  </div>
+</footer>
+
+<script src="assets/app.js?v=1"></script>
+</body>
+</html>
