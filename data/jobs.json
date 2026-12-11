@@ -1,54 +1,54 @@
 {
- "generated_at": "2026-12-11T13:50:47+00:00",
+ "generated_at": "2026-12-11T13:52:32+00:00",
  "profile": "Vishal John Varghese",
  "total_fetched": 5689,
  "total_unique": 3753,
- "total_matched": 251,
+ "total_matched": 255,
  "sources": {
   "Remotive": {
    "ok": true,
    "count": 13,
-   "secs": 0.2
+   "secs": 0.1
   },
   "Arbeitnow": {
    "ok": true,
    "count": 300,
-   "secs": 0.7
+   "secs": 0.2
   },
   "Himalayas": {
    "ok": true,
    "count": 20,
-   "secs": 0.4
+   "secs": 0.1
   },
   "Jobicy": {
    "ok": true,
    "count": 100,
-   "secs": 0.6
+   "secs": 0.1
   },
   "RemoteOK": {
    "ok": true,
    "count": 100,
-   "secs": 2.4
+   "secs": 0.4
   },
   "WeWorkRemotely": {
    "ok": true,
    "count": 25,
-   "secs": 0.3
+   "secs": 0.1
   },
   "Greenhouse": {
    "ok": true,
    "count": 3657,
-   "secs": 10.2
+   "secs": 1.3
   },
   "Ashby": {
    "ok": true,
    "count": 1406,
-   "secs": 8.6
+   "secs": 0.9
   },
   "Lever": {
    "ok": true,
    "count": 68,
-   "secs": 4.5
+   "secs": 7.0
   }
  },
  "jobs": [
@@ -148,8 +148,8 @@
    "region": "India",
    "score": 71,
    "matched": [
-    "python",
     "platform",
+    "python",
     "infrastructure",
     "llm",
     "ai",
@@ -886,19 +886,22 @@
    "matched": []
   },
   {
-   "title": "Senior Support Engineer",
-   "company": "GitLab",
-   "location": "Bangalore, India",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8692874002",
-   "source": "Greenhouse · gitlab",
-   "remote": false,
-   "posted": "2026-11-06T15:25:07-05:00",
+   "title": "Senior Manager, Software Engineering - AI Developer Productivity (Dev Agents and SRE AI)",
+   "company": "Samsara",
+   "location": "Remote - US",
+   "url": "https://www.samsara.com/company/careers/roles/8374911?gh_jid=8374911",
+   "source": "Greenhouse · samsara",
+   "remote": true,
+   "posted": "2026-12-02T10:47:46-05:00",
    "desc": "",
    "salary": "",
    "tags": [],
-   "region": "India",
+   "region": "Remote (global)",
    "score": 48,
-   "matched": []
+   "matched": [
+    "sre",
+    "ai"
+   ]
   },
   {
    "title": "Security Engineer, Infrastructure Security",
@@ -1113,8 +1116,8 @@
    "score": 46,
    "matched": [
     "kubernetes",
-    "java",
     "microservices",
+    "java",
     "ai"
    ]
   },
@@ -1210,6 +1213,23 @@
    "score": 45,
    "matched": [
     "ai"
+   ]
+  },
+  {
+   "title": "Senior Software Engineer - Data Platform",
+   "company": "Samsara",
+   "location": "Remote - US",
+   "url": "https://www.samsara.com/company/careers/roles/8141959?gh_jid=8141959",
+   "source": "Greenhouse · samsara",
+   "remote": true,
+   "posted": "2026-12-09T20:39:21-05:00",
+   "desc": "",
+   "salary": "",
+   "tags": [],
+   "region": "Remote (global)",
+   "score": 45,
+   "matched": [
+    "platform"
    ]
   },
   {
@@ -1377,11 +1397,11 @@
    "region": "Remote (global)",
    "score": 44,
    "matched": [
-    "docker",
     "java",
+    "docker",
     "typescript",
-    "llm",
     "api gateway",
+    "llm",
     "ai",
     "rag"
    ]
@@ -1915,6 +1935,23 @@
    "matched": []
   },
   {
+   "title": "Senior Manager, Software Engineering, Infrastructure",
+   "company": "Samsara",
+   "location": "Remote - US",
+   "url": "https://www.samsara.com/company/careers/roles/8148638?gh_jid=8148638",
+   "source": "Greenhouse · samsara",
+   "remote": true,
+   "posted": "2026-12-02T10:47:46-05:00",
+   "desc": "",
+   "salary": "",
+   "tags": [],
+   "region": "Remote (global)",
+   "score": 38,
+   "matched": [
+    "infrastructure"
+   ]
+  },
+  {
    "title": "Senior Software Engineer I/II - Infrastructure",
    "company": "Samsara",
    "location": "Remote - US",
@@ -2003,8 +2040,8 @@
    "matched": [
     "infrastructure",
     "site reliability",
-    "rag",
-    "ai"
+    "ai",
+    "rag"
    ]
   },
   {
@@ -2025,8 +2062,8 @@
    "matched": [
     "platform",
     "infrastructure",
-    "rag",
-    "ai"
+    "ai",
+    "rag"
    ]
   },
   {
@@ -2609,8 +2646,8 @@
    "score": 30,
    "matched": [
     "infrastructure",
-    "rag",
-    "ai"
+    "ai",
+    "rag"
    ]
   },
   {
@@ -3420,8 +3457,8 @@
     "distributed",
     "networking",
     "observability",
-    "ai",
-    "redis"
+    "redis",
+    "ai"
    ]
   },
   {
@@ -3543,12 +3580,12 @@
    "matched": [
     "kubernetes",
     "platform",
+    "java",
     "docker",
     "microservices",
-    "java",
     "postgres",
     "llm",
-    "ai"
+    "redis"
    ]
   },
   {
@@ -3640,9 +3677,9 @@
    "matched": [
     "platform",
     "infrastructure",
-    "ci/cd",
     "postgres",
     "high availab",
+    "ci/cd",
     "observability",
     "ai",
     "rag"
@@ -3730,8 +3767,8 @@
    "score": 25,
    "matched": [
     "infrastructure",
-    "rag",
-    "ai"
+    "ai",
+    "rag"
    ]
   },
   {
@@ -3749,8 +3786,8 @@
    "score": 25,
    "matched": [
     "infrastructure",
-    "rag",
-    "ai"
+    "ai",
+    "rag"
    ]
   },
   {
@@ -3838,10 +3875,25 @@
    "matched": []
   },
   {
-   "title": "Sr. Software Engineer I",
+   "title": "Manager II, Software Engineering",
    "company": "Samsara",
    "location": "Remote - US",
-   "url": "https://www.samsara.com/company/careers/roles/7985175?gh_jid=7985175",
+   "url": "https://www.samsara.com/company/careers/roles/8180693?gh_jid=8180693",
+   "source": "Greenhouse · samsara",
+   "remote": true,
+   "posted": "2026-12-02T10:47:46-05:00",
+   "desc": "",
+   "salary": "",
+   "tags": [],
+   "region": "Remote (global)",
+   "score": 25,
+   "matched": []
+  },
+  {
+   "title": "Software Engineer II",
+   "company": "Samsara",
+   "location": "Remote - US",
+   "url": "https://www.samsara.com/company/careers/roles/8223645?gh_jid=8223645",
    "source": "Greenhouse · samsara",
    "remote": true,
    "posted": "2026-12-02T10:47:46-05:00",
@@ -4303,6 +4355,21 @@
    "matched": []
   },
   {
+   "title": "Senior Solutions Architect",
+   "company": "GitLab",
+   "location": "Remote, South Korea",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8783485002",
+   "source": "Greenhouse · gitlab",
+   "remote": true,
+   "posted": "2026-11-06T15:25:07-05:00",
+   "desc": "",
+   "salary": "",
+   "tags": [],
+   "region": "Remote (global)",
+   "score": 23,
+   "matched": []
+  },
+  {
    "title": "Senior Solutions Architect - Japan",
    "company": "GitLab",
    "location": "Remote, Japan",
@@ -4385,6 +4452,21 @@
    "matched": [
     "platform"
    ]
+  },
+  {
+   "title": "Senior Support Engineer",
+   "company": "GitLab",
+   "location": "Remote, South Korea",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8692880002",
+   "source": "Greenhouse · gitlab",
+   "remote": true,
+   "posted": "2026-11-25T20:33:55-05:00",
+   "desc": "",
+   "salary": "",
+   "tags": [],
+   "region": "Remote (global)",
+   "score": 23,
+   "matched": []
   },
   {
    "title": "Applied AI Engineer, Startups (Korean-speaking)",
@@ -4491,21 +4573,6 @@
    "source": "Greenhouse · druva",
    "remote": true,
    "posted": "2026-12-09T16:53:59-05:00",
-   "desc": "",
-   "salary": "",
-   "tags": [],
-   "region": "Remote (global)",
-   "score": 23,
-   "matched": []
-  },
-  {
-   "title": "Senior Data Engineer",
-   "company": "Samsara",
-   "location": "Remote - US",
-   "url": "https://www.samsara.com/company/careers/roles/7922530?gh_jid=7922530",
-   "source": "Greenhouse · samsara",
-   "remote": true,
-   "posted": "2026-12-09T20:34:33-05:00",
    "desc": "",
    "salary": "",
    "tags": [],
@@ -4635,8 +4702,8 @@
    "score": 22,
    "matched": [
     "infrastructure",
-    "rag",
-    "ai"
+    "ai",
+    "rag"
    ]
   },
   {
@@ -4689,8 +4756,8 @@
    "score": 22,
    "matched": [
     "infrastructure",
-    "rag",
-    "ai"
+    "ai",
+    "rag"
    ]
   },
   {
