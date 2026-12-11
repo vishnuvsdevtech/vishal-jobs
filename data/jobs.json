@@ -1,54 +1,69 @@
 {
- "generated_at": "2026-12-11T13:52:32+00:00",
+ "generated_at": "2026-12-11T14:51:37+00:00",
  "profile": "Vishal John Varghese",
- "total_fetched": 5689,
- "total_unique": 3753,
- "total_matched": 255,
+ "total_fetched": 6169,
+ "total_unique": 4095,
+ "total_matched": 295,
  "sources": {
   "Remotive": {
    "ok": true,
    "count": 13,
-   "secs": 0.1
+   "secs": 0.3
   },
   "Arbeitnow": {
    "ok": true,
    "count": 300,
-   "secs": 0.2
+   "secs": 1.2
   },
   "Himalayas": {
    "ok": true,
    "count": 20,
-   "secs": 0.1
+   "secs": 0.2
   },
   "Jobicy": {
    "ok": true,
    "count": 100,
-   "secs": 0.1
+   "secs": 1.1
   },
   "RemoteOK": {
    "ok": true,
    "count": 100,
-   "secs": 0.4
+   "secs": 2.4
   },
   "WeWorkRemotely": {
    "ok": true,
    "count": 25,
-   "secs": 0.1
+   "secs": 0.3
   },
   "Greenhouse": {
    "ok": true,
-   "count": 3657,
-   "secs": 1.3
+   "count": 3756,
+   "secs": 15.5
   },
   "Ashby": {
    "ok": true,
-   "count": 1406,
-   "secs": 0.9
+   "count": 1454,
+   "secs": 13.5
   },
   "Lever": {
    "ok": true,
-   "count": 68,
-   "secs": 7.0
+   "count": 301,
+   "secs": 24.0
+  },
+  "SmartRecruiters": {
+   "ok": true,
+   "count": 100,
+   "secs": 0.4
+  },
+  "Adzuna": {
+   "ok": false,
+   "error": "RuntimeError: no ADZUNA_APP_ID/ADZUNA_APP_KEY set - skipping",
+   "count": 0
+  },
+  "Jooble": {
+   "ok": false,
+   "error": "RuntimeError: no JOOBLE_KEY set - skipping",
+   "count": 0
   }
  },
  "jobs": [
@@ -67,8 +82,157 @@
    "score": 92,
    "matched": [
     "platform",
+    "sre",
+    "site reliability"
+   ]
+  },
+  {
+   "title": "Deployment Engineer",
+   "company": "Sarvam",
+   "location": "Bengaluru",
+   "url": "https://jobs.ashbyhq.com/sarvam/d2d593e6-be5a-4431-b1fa-86f18d1c7edf",
+   "source": "Ashby · sarvam",
+   "remote": false,
+   "posted": "2026-12-03T06:09:06.340+00:00",
+   "desc": "LOCATION - New Delhi or Bengaluru EXPERIENCE - 3 to 12 years, level set by experience TRAVEL - About 25 to 40% to customer sites You install, upgrade and run Sarvam's AI platform and products (our models, voice and chat agents, and the applications built on them) inside the data centres of government departments and large enterprises, often with no internet access. You partner with our Forward Deployed Engineers: you make the platform run, they make it useful. We are hiring at every level, from engineers to the person who leads this team. What you will do • Install Sarvam's products at customer sites on single servers and on existing Kubernetes or OpenShift clusters, using our Helm charts, Ansible playbooks and offline release bundles. • Plan each install with the customer's IT, network and security teams: sizing, firewall rules, DNS, certificates, time sync, storage and access. • Run upgrades, apply fixes and handle support for live sites, remotely where possible and on-site where not. • Diagnose problems across the stack: Linux, networking, containers, Kubernetes, databases and the application. • Turn every manual step into code: improve the playbooks, preflight checks, runbooks ",
+   "salary": "",
+   "tags": [],
+   "region": "India",
+   "score": 83,
+   "matched": [
+    "kubernetes",
+    "platform",
+    "networking",
+    "linux",
+    "dns",
+    "helm",
+    "ansible",
+    "ai"
+   ]
+  },
+  {
+   "title": "Staff Engineer, API Platform",
+   "company": "Sarvam",
+   "location": "Bengaluru",
+   "url": "https://jobs.ashbyhq.com/sarvam/48b2c236-a7e7-475d-b98b-4eb942e85dc7",
+   "source": "Ashby · sarvam",
+   "remote": false,
+   "posted": "2026-05-21T06:34:24.832+00:00",
+   "desc": "About Sarvam Sarvam is building the bedrock of Sovereign AI for India. The company is developing India’s full-stack sovereign AI platform, building across research, models, infrastructure and applications with a singular focus on making AI genuinely work for India. Sarvam works with leading enterprises and public institutions and is backed by Lightspeed, Peak XV, and Khosla Ventures. Sarvam partners with India’s leading brands, including Tata Capital, SBI Life, CRED, IDFC, and LIC. About the Role Sarvam's model APIs (ASR, TTS, Vision, LLM, Translate) are how developers and enterprises ship products on our foundation models. The platform handles tens of millions of API calls every day, over HTTP and WebSockets, with metering, billing, prepaid wallets, and rate-limiting all part of the same stack. Today it's FastAPI and Python; we're in the middle of rewriting it in Go. We're hiring a Staff Engineer to own this platform end-to-end. The architecture. The reliability. The performance. The standards. This is an IC role. What You’ll Do The end-to-end design and evolution of the platform, from the moment a request hits the edge to the response that goes back out The Python→Go rewrite: lea",
+   "salary": "",
+   "tags": [],
+   "region": "India",
+   "score": 80,
+   "matched": [
+    "platform",
+    "python",
+    "infrastructure",
+    "llm",
+    "ai"
+   ]
+  },
+  {
+   "title": "Lead Site Reliability Engineer",
+   "company": "Zeta",
+   "location": "Hyderabad/Bangalore",
+   "url": "https://jobs.lever.co/zeta/803792f5-0e9c-45bc-82ce-c0a552ce0cf8",
+   "source": "Lever · zeta",
+   "remote": false,
+   "posted": "2026-07-22T05:59:13.951000+00:00",
+   "desc": "About Us Build the future of banking. Zeta is a next-generation banking technology company providing cloud-native, fully stackable processing and core banking platforms for issuers. With a focus on scalability, compliance, and innovation, Zeta empowers financial institutions to modernize their technology infrastructure and deliver secure, seamless digital banking experiences. Our impact runs at real-world scale. Today, over 25 million cards are live on Zeta-powered platforms across 7 countries, supported by a passionate team of 1,700+ Zetanauts across India, the US, EMEA, and Asia. Backed by SoftBank Vision Fund, Mastercard, and other reputed strategic investors, we reached a valuation of $2 billion in 2025. Our focus is on establishing product lines that focus on key outcomes by addressing real customer pain points, modernizing legacy systems, and strengthening core fundamentals. As a result, our systems and platforms support a wide range of banking and payments capabilities, including: 1. Tachyon, our cloud-native banking stack built for population-scale systems 2. Cipher, our unified authentication platform for secure, high-volume banking environments 3. Digital Credit as a Serv",
+   "salary": "",
+   "tags": [],
+   "region": "India",
+   "score": 79,
+   "matched": [
+    "platform",
+    "infrastructure",
     "site reliability",
-    "sre"
+    "ai"
+   ]
+  },
+  {
+   "title": "Software Development Engineer 3, Data Infrastructure",
+   "company": "Sarvam",
+   "location": "Bengaluru",
+   "url": "https://jobs.ashbyhq.com/sarvam/98a3eeee-68b8-4555-bdc6-3dd683980343",
+   "source": "Ashby · sarvam",
+   "remote": false,
+   "posted": "2026-11-11T11:31:01.580+00:00",
+   "desc": "The Role Sarvam's products produce events, model traces, evals and billing data, and need to read that data back. The Data Platform team builds and runs the central data infrastructure every product uses: ingestion, streaming, the analytical warehouse, transformations, access control and audit. We are hiring a Software Engineer / Senior Software Engineer (2–5 years of experience) to own this platform end to end. You will design, build and run systems that other teams depend on in production, and make real decisions on database internals, streaming and platform design. Stack: Go/Python, ClickHouse Cloud, Kafka, Avro, Airflow, dbt, Kubernetes, Terraform, AWS. What You'll Own & Do Build and run the ingestion path: the service every product sends events to, Kafka behind it, and the pipes that land data in ClickHouse within seconds. Own schema validation, rate limits, dead-letter handling and the client SDKs. Own the warehouse: ClickHouse Cloud. Design tables for the read path (sorting keys, partitions, materialized views, TTL), separate compute per workload, set per-user limits and per-tenant isolation, and attribute cost to the team that spent it. Build reliable data pipelines and sol",
+   "salary": "",
+   "tags": [],
+   "region": "India",
+   "score": 79,
+   "matched": [
+    "kubernetes",
+    "platform",
+    "python",
+    "infrastructure",
+    "terraform",
+    "ai"
+   ]
+  },
+  {
+   "title": "Staff Engineer, Product Infrastructure",
+   "company": "Sarvam",
+   "location": "Bengaluru",
+   "url": "https://jobs.ashbyhq.com/sarvam/10f11bb2-fe15-4743-9b3f-81da6743ea6a",
+   "source": "Ashby · sarvam",
+   "remote": false,
+   "posted": "2026-05-12T14:36:10.352+00:00",
+   "desc": "About Sarvam Sarvam is building the bedrock of Sovereign AI for India. The company is developing India’s full-stack sovereign AI platform, building across research, models, infrastructure and applications with a singular focus on making AI genuinely work for India. Sarvam works with leading enterprises and public institutions and is backed by Lightspeed, Peak XV, and Khosla Ventures. Sarvam partners with India’s leading brands, including Tata Capital, SBI Life, CRED, IDFC, and LIC. The Role At the heart of Sarvam’s conversational AI platform sits the system that lets our customers build, configure, deploy, and operate voice agents and campaigns — at scale. Today it handles 50M+ minutes of conversations every month, and it’s growing fast. We’re looking for a Staff Engineer to own this system end-to-end. The data model. The APIs. The orchestration. The reliability. The performance. The standards we hold ourselves to. This is an IC role with the scope and authority of one — no people management, just the systems and the bar. What You’ll Own • The end-to-end backend for agent, campaign, and user management — from data modeling through API design to deployment, in Python and FastAPI • W",
+   "salary": "",
+   "tags": [],
+   "region": "India",
+   "score": 77,
+   "matched": [
+    "platform",
+    "python",
+    "infrastructure",
+    "ai"
+   ]
+  },
+  {
+   "title": "Lead DevOps Engineer",
+   "company": "Paytm",
+   "location": "Noida, Uttar Pradesh",
+   "url": "https://jobs.lever.co/paytm/36c5d486-c953-401f-a5eb-5689ad86f373",
+   "source": "Lever · paytm",
+   "remote": false,
+   "posted": "2026-11-02T09:42:24.279000+00:00",
+   "desc": "About Us: Paytm is India's leading mobile payments and financial services distribution company. Pioneer of the mobile QR payments revolution in India, Paytm builds technologies that help small businesses with payments and commerce. Paytm’s mission is to serve half a billion Indians and bring them to the mainstream economy with the help of technology and innovation. About the Role: As a DevOps Lead, you will own the DevOps platform, infrastructure strategy, and operational excellence across systems. You will drive architecture decisions, standardize best practices, and lead initiatives across scalability, observability, cost optimization, and automation. This role requires a strong blend of technical depth, system design thinking, and leadership, enabling teams to deliver software efficiently and reliably at scale. What You Will Do: ● Define and evolve the DevOps platform architecture to support scalable and reliable systems ● Design and standardize CI/CD and GitOps workflows for consistent and efficient deployments ● Drive adoption of progressive deployment strategies (canary, rollouts, etc.) to minimize risk ● Own container orchestration platforms (Kubernetes/EKS/etc) and ensure p",
+   "salary": "",
+   "tags": [],
+   "region": "India",
+   "score": 77,
+   "matched": [
+    "kubernetes",
+    "platform",
+    "infrastructure",
+    "ci/cd",
+    "observability",
+    "ai"
+   ]
+  },
+  {
+   "title": "Platform Engineer, AI Infrastructure",
+   "company": "Sarvam",
+   "location": "Bengaluru",
+   "url": "https://jobs.ashbyhq.com/sarvam/fcb15601-6440-41f7-aa79-b9992057a4b2",
+   "source": "Ashby · sarvam",
+   "remote": false,
+   "posted": "2026-06-29T08:51:22.501+00:00",
+   "desc": "Platform Engineer - AI Infrastructure About Sarvam Sarvam is building the bedrock of Sovereign AI for India. The company is developing India’s full-stack sovereign AI platform, building across research, models, infrastructure and applications with a singular focus on making AI genuinely work for India. Sarvam works with leading enterprises and public institutions and is backed by Lightspeed, Peak XV, and Khosla Ventures. Sarvam partners with India’s leading brands, including Tata Capital, SBI Life, CRED, IDFC, and LIC. About the Role Sarvam runs a large, multi-vendor GPU fleet that serves two demanding workloads on the same physical infrastructure: training jobs that span hundreds of GPUs, and inference services that must hold a flat p99 under production load. This role builds the platform that sits on top of that fleet - the scheduling, scaling, multi-tenancy, serving, and self-service layers that let our ML teams use thousands of GPUs without a human in the loop for every job. This is the build side of infrastructure, not the operate side. Our SREs keep the fleet reliable and carry the pager; you build the systems that make the fleet usable - and that make it break less in the fi",
+   "salary": "",
+   "tags": [],
+   "region": "India",
+   "score": 76,
+   "matched": [
+    "platform",
+    "infrastructure",
+    "sre",
+    "ai"
    ]
   },
   {
@@ -119,6 +283,28 @@
    ]
   },
   {
+   "title": "Software Development Engineer 2, API",
+   "company": "Sarvam",
+   "location": "Bengaluru",
+   "url": "https://jobs.ashbyhq.com/sarvam/f46a00ea-a25b-478d-92b9-7a2deb129f5b",
+   "source": "Ashby · sarvam",
+   "remote": false,
+   "posted": "2026-12-03T11:39:16.950+00:00",
+   "desc": "About Sarvam Sarvam is building the bedrock of Sovereign AI for India. The company is developing India's full-stack sovereign AI platform, building across research, models, infrastructure and applications with a singular focus on making AI genuinely work for India. Sarvam works with leading enterprises and public institutions and is backed by Lightspeed, Peak XV, and Khosla Ventures. Sarvam partners with India's leading brands, including Tata Capital, SBI Life, CRED, IDFC, and LIC. About the Role We are hiring Backend Engineers for our API team, responsible for exposing and managing a family of ML models — ASR, TTS, LLM, Vision, and more — over high-performance APIs. You will build low-latency, fault-tolerant, and cloud-agnostic systems that serve millions of requests reliably across Azure, AWS, GCP, and on-prem infrastructures. What You'll Do • Design, develop, and optimise Python-based APIs (FastAPI, Django, Flask, or similar) for serving ML models at scale. • Build robust communication layers using HTTP, WebSockets, and gRPC. • Architect low-latency, fault-tolerant, and secure backend systems for real-time inference workloads. • Implement authentication, rate limiting, prioritis",
+   "salary": "",
+   "tags": [],
+   "region": "India",
+   "score": 72,
+   "matched": [
+    "platform",
+    "python",
+    "infrastructure",
+    "llm",
+    "grpc",
+    "ai"
+   ]
+  },
+  {
    "title": "Technical Support Engineer Contract",
    "company": "CertifyOS",
    "location": "Bengaluru",
@@ -157,6 +343,66 @@
    ]
   },
   {
+   "title": "Software Development Engineer 2, API Platform",
+   "company": "Sarvam",
+   "location": "Bengaluru",
+   "url": "https://jobs.ashbyhq.com/sarvam/fd9ca9f7-c546-4264-acc6-ee4e58c0e693",
+   "source": "Ashby · sarvam",
+   "remote": false,
+   "posted": "2026-10-29T06:49:35.210+00:00",
+   "desc": "About the Role Sarvam's model APIs (LLM, ASR, TTS, Vision, Translate) are how developers and enterprises ship products on our foundation models. Our OpenAI-compatible LLM APIs route every request across multiple model deployments, with streaming, failover, metering, billing, and rate-limiting all part of the same stack. Today it's FastAPI and Python; we're in the middle of rewriting it in Go. We're hiring a Software Engineer (SDE 2) to own core parts of this platform. The features. The reliability. The performance. This is an IC role. What You'll Do Building and evolving the LLM API platform, from the moment a request hits the edge to the response that goes back out The Python→Go rewrite: building services in Go alongside the existing Python stack, without compromising reliability Streaming infrastructure: SSE for Chat Completions and Responses, long-lived connections, clean handling of cancellations and client disconnects Routing and failover: weighted provider chains, retries with backoff, and latency-driven admission control across model deployments Protocol compatibility: keeping the API faithful to the OpenAI spec across inference servers (vLLM, SGLang, Dynamo) that each behav",
+   "salary": "",
+   "tags": [],
+   "region": "India",
+   "score": 69,
+   "matched": [
+    "platform",
+    "python",
+    "infrastructure",
+    "llm",
+    "ai"
+   ]
+  },
+  {
+   "title": "Staff Engineer, Telephony",
+   "company": "Sarvam",
+   "location": "Bengaluru",
+   "url": "https://jobs.ashbyhq.com/sarvam/ae7aa8a8-1f60-45f2-ac9d-09b48d4adbef",
+   "source": "Ashby · sarvam",
+   "remote": false,
+   "posted": "2026-10-06T06:09:12.911+00:00",
+   "desc": "About Sarvam Sarvam is building the bedrock of Sovereign AI for India. The company is developing India’s full-stack sovereign AI platform, building across research, models, infrastructure and applications with a singular focus on making AI genuinely work for India. Sarvam works with leading enterprises and public institutions and is backed by Lightspeed, Peak XV, and Khosla Ventures. Sarvam partners with India’s leading brands, including Tata Capital, SBI Life, CRED, IDFC, and LIC. The Role Samvaad is a conversational AI platform for enterprises, startups, digital natives, and governments. We are hiring hands-on technical owners who can take ambiguous problems through to reliable production systems. At the heart of Sarvam’s conversational AI platform sits the system that lets our customers build, configure, deploy, and operate voice agents and campaigns - at scale. The platform currently powers millions of voice calls a day that are deeply personalised and understands the users. We’re looking for a Staff Engineer to own this system end-to-end. The data model. The APIs. The orchestration. The reliability. The performance. The standards we hold ourselves to. This is an IC role with t",
+   "salary": "",
+   "tags": [],
+   "region": "India",
+   "score": 68,
+   "matched": [
+    "platform",
+    "infrastructure",
+    "ai"
+   ]
+  },
+  {
+   "title": "Senior Site Reliability Engineer",
+   "company": "Zeta",
+   "location": "Hyderabad",
+   "url": "https://jobs.lever.co/zeta/6c5a8ebc-94b9-41f7-9a49-1659956343eb",
+   "source": "Lever · zeta",
+   "remote": false,
+   "posted": "2023-06-05T08:32:30.119000+00:00",
+   "desc": "About us Build the future of banking. Zeta is a next-generation banking technology company providing cloud-native, fully stackable processing and core banking platforms for issuers. With a focus on scalability, compliance, and innovation, Zeta empowers financial institutions to modernize their technology infrastructure and deliver secure, seamless digital banking experiences. Our impact runs at real-world scale. Today, over 25 million cards are live on Zeta-powered platforms across 7 countries, supported by a passionate team of 1,700+ Zetanauts across India, the US, EMEA, and Asia. Backed by SoftBank Vision Fund, Mastercard, and other reputed strategic investors, we reached a valuation of $2 billion in 2025. Our focus is on establishing product lines that focus on key outcomes by addressing real customer pain points, modernizing legacy systems, and strengthening core fundamentals. As a result, our systems and platforms support a wide range of banking and payments capabilities, including: 1. Tachyon, our cloud-native banking stack built for population-scale systems 2. Cipher, our unified authentication platform for secure, high-volume banking environments 3. Digital Credit as a Serv",
+   "salary": "",
+   "tags": [],
+   "region": "India",
+   "score": 67,
+   "matched": [
+    "platform",
+    "infrastructure",
+    "site reliability",
+    "ai"
+   ]
+  },
+  {
    "title": "Staff Software Engineer - Platform and Infrastructure",
    "company": "Samsara",
    "location": "Bengaluru - BLR1",
@@ -172,6 +418,67 @@
    "matched": [
     "platform",
     "infrastructure"
+   ]
+  },
+  {
+   "title": "Staff Engineer, Security Architecture",
+   "company": "Sarvam",
+   "location": "Bengaluru",
+   "url": "https://jobs.ashbyhq.com/sarvam/15f54391-eff9-4775-9846-76449ec615b4",
+   "source": "Ashby · sarvam",
+   "remote": false,
+   "posted": "2026-12-02T05:58:45.229+00:00",
+   "desc": "The role A Staff-level individual contributor who designs zero trust, access to model weights, DPDP data flows and isolation for sovereign and on-prem deployments, and is the technical owner of every vendor and MSSP relationship. Every security decision the later hires make builds on this person's design. Team and reporting Reports to the Head of Security (CISO). Technical lead for the AppSec, AI Security and DevSecOps engineers without direct reports, and stays an individual contributor. Partners directly with the CISO, CTO and research leads. Location and work mode Bengaluru, hybrid. Expected in office with product and research leads for design reviews. Occasional travel to client or sovereign on-prem sites. Experience 10+ years in security engineering, of which at least 5 in product or application security architecture and at least 2 securing ML/LLM systems — RAG, agents, model serving or training pipelines — in production. Has been the named security architect for a platform used by regulated customers. Must-have skills Secure design reviews of web, API and AI architectures, with data-flow and trust-boundary mapping. Threat modelling and abuse cases across applications, models,",
+   "salary": "",
+   "tags": [],
+   "region": "India",
+   "score": 65,
+   "matched": [
+    "platform",
+    "llm",
+    "rag",
+    "ai"
+   ]
+  },
+  {
+   "title": "Lead/Senior Lead - Data Devops",
+   "company": "Paytm",
+   "location": "Noida, Uttar Pradesh",
+   "url": "https://jobs.lever.co/paytm/4a5c3f39-94d6-4581-9b73-65a2895cb03d",
+   "source": "Lever · paytm",
+   "remote": false,
+   "posted": "2026-08-07T10:07:41.091000+00:00",
+   "desc": "About Us: Paytm is India's leading mobile payments and financial services distribution company. Pioneer of the mobile QR payments revolution in India, Paytm builds technologies that help small businesses with payments and commerce. Paytm’s mission is to serve half a billion Indians and bring them to the mainstream economy with the help of technology. Job Overview: We are seeking an experienced Data DevOps to lead our Data DevOps team in building, managing, and optimizing high-scale, secure, and reliable big data platforms. The ideal candidate will combine strong technical expertise with proven leadership skills, driving best practices in cloud infrastructure, automation, CI/CD, and big data technologies. This role involves managing cross-functional priorities, mentoring engineers, and ensuring delivery of high-quality, scalable data solutions. Key Responsibilities: ● Lead, mentor, and grow a high-performing Data DevOps team, fostering technical excellence and ownership. ● Drive architecture, design, and implementation of large-scale cloud and data infrastructure, ensuring scalability, performance, and security. ● Collaborate closely with Data Engineering, Data Science, Analytics, a",
+   "salary": "",
+   "tags": [],
+   "region": "India",
+   "score": 64,
+   "matched": [
+    "platform",
+    "infrastructure",
+    "ci/cd",
+    "ai"
+   ]
+  },
+  {
+   "title": "Software Development Engineer 3, Samvaad",
+   "company": "Sarvam",
+   "location": "Bengaluru",
+   "url": "https://jobs.ashbyhq.com/sarvam/4c7378a7-6736-4038-b584-f2dc242d756c",
+   "source": "Ashby · sarvam",
+   "remote": false,
+   "posted": "2026-11-04T11:59:46.259+00:00",
+   "desc": "About Sarvam Sarvam is building the bedrock of Sovereign AI for India. The company is developing India's full-stack sovereign AI platform, building across research, models, infrastructure and applications with a singular focus on making AI genuinely work for India. Sarvam works with leading enterprises and public institutions and is backed by Lightspeed, Peak XV, and Khosla Ventures. Sarvam partners with India's leading brands, including Tata Capital, SBI Life, CRED, IDFC, and LIC. About the Role We are looking for a skilled Backend Engineer to join our Conversational Agents team, building Samvaad — our voice and AI-driven dialogue platform. A day at Samvaad means tackling hard problems, fast feedback, and real impact, all while working with a team that loves tinkering and shipping. You'll design and develop the server-side logic, APIs, and platform orchestration that powers AI conversations for millions of Indians. What You'll Do • Build and maintain backend services — scalable APIs (REST/gRPC), fault-tolerant systems, and clean, testable code. • Design schemas, tune queries (Postgres/NoSQL), manage unstructured data, and apply caching and indexing strategies for performance. • De",
+   "salary": "",
+   "tags": [],
+   "region": "India",
+   "score": 64,
+   "matched": [
+    "platform",
+    "infrastructure",
+    "postgres",
+    "grpc",
+    "ai"
    ]
   },
   {
@@ -252,6 +559,106 @@
    "matched": []
   },
   {
+   "title": "Site Reliability Engineer II",
+   "company": "Zeta",
+   "location": "Hyderabad",
+   "url": "https://jobs.lever.co/zeta/4dfd3df1-9520-4e20-9b9b-3a1fa80ad323",
+   "source": "Lever · zeta",
+   "remote": false,
+   "posted": "2026-10-28T08:14:41.893000+00:00",
+   "desc": "About us Build the future of banking. Zeta is a next-generation banking technology company providing cloud-native, fully stackable processing and core banking platforms for issuers. With a focus on scalability, compliance, and innovation, Zeta empowers financial institutions to modernize their technology infrastructure and deliver secure, seamless digital banking experiences. Our impact runs at real-world scale. Today, over 25 million cards are live on Zeta-powered platforms across 7 countries, supported by a passionate team of 1,700+ Zetanauts across India, the US, EMEA, and Asia. Backed by SoftBank Vision Fund, Mastercard, and other reputed strategic investors, we reached a valuation of $2 billion in 2025. Our focus is on establishing product lines that focus on key outcomes by addressing real customer pain points, modernizing legacy systems, and strengthening core fundamentals. As a result, our systems and platforms support a wide range of banking and payments capabilities, including: 1. Tachyon, our cloud-native banking stack built for population-scale systems 2. Cipher, our unified authentication platform for secure, high-volume banking environments 3. Digital Credit as a Serv",
+   "salary": "",
+   "tags": [],
+   "region": "India",
+   "score": 62,
+   "matched": [
+    "platform",
+    "infrastructure",
+    "site reliability",
+    "ai"
+   ]
+  },
+  {
+   "title": "Manager Site Reliability Engineer",
+   "company": "Zeta",
+   "location": "Mumbai",
+   "url": "https://jobs.lever.co/zeta/bf61238b-c630-4f34-a940-77398c388bb3",
+   "source": "Lever · zeta",
+   "remote": false,
+   "posted": "2026-11-24T08:20:52.478000+00:00",
+   "desc": "About Us Build the future of banking. Zeta is a next-generation banking technology company providing cloud-native, fully stackable processing and core banking platforms for issuers. With a focus on scalability, compliance, and innovation, Zeta empowers financial institutions to modernize their technology infrastructure and deliver secure, seamless digital banking experiences. Our impact runs at real-world scale. Today, over 25 million cards are live on Zeta-powered platforms across 7 countries, supported by a passionate team of 1,700+ Zetanauts across India, the US, EMEA, and Asia. Backed by SoftBank Vision Fund, Mastercard, and other reputed strategic investors, we reached a valuation of $2 billion in 2025. Our focus is on establishing product lines that focus on key outcomes by addressing real customer pain points, modernizing legacy systems, and strengthening core fundamentals. As a result, our systems and platforms support a wide range of banking and payments capabilities, including: 1. Tachyon, our cloud-native banking stack built for population-scale systems 2. Cipher, our unified authentication platform for secure, high-volume banking environments 3. Digital Credit as a Serv",
+   "salary": "",
+   "tags": [],
+   "region": "India",
+   "score": 62,
+   "matched": [
+    "platform",
+    "infrastructure",
+    "site reliability",
+    "ai"
+   ]
+  },
+  {
+   "title": "Site Reliability Engineer- II",
+   "company": "Zeta",
+   "location": "Mumbai",
+   "url": "https://jobs.lever.co/zeta/4348c6d2-1d2e-487e-ba16-ea48881de935",
+   "source": "Lever · zeta",
+   "remote": false,
+   "posted": "2026-12-09T08:38:45.473000+00:00",
+   "desc": "About us Build the future of banking. Zeta is a next-generation banking technology company providing cloud-native, fully stackable processing and core banking platforms for issuers. With a focus on scalability, compliance, and innovation, Zeta empowers financial institutions to modernize their technology infrastructure and deliver secure, seamless digital banking experiences. Our impact runs at real-world scale. Today, over 25 million cards are live on Zeta-powered platforms across 7 countries, supported by a passionate team of 1,700+ Zetanauts across India, the US, EMEA, and Asia. Backed by SoftBank Vision Fund, Mastercard, and other reputed strategic investors, we reached a valuation of $2 billion in 2025. Our focus is on establishing product lines that focus on key outcomes by addressing real customer pain points, modernizing legacy systems, and strengthening core fundamentals. As a result, our systems and platforms support a wide range of banking and payments capabilities, including: 1. Tachyon, our cloud-native banking stack built for population-scale systems 2. Cipher, our unified authentication platform for secure, high-volume banking environments 3. Digital Credit as a Serv",
+   "salary": "",
+   "tags": [],
+   "region": "India",
+   "score": 62,
+   "matched": [
+    "platform",
+    "infrastructure",
+    "site reliability",
+    "ai"
+   ]
+  },
+  {
+   "title": "Software Development Engineer 3, Infrastructure Security (DevSecOps)",
+   "company": "Sarvam",
+   "location": "Bengaluru",
+   "url": "https://jobs.ashbyhq.com/sarvam/1dd07b8b-0c0b-422a-8ff4-c99bdc5add68",
+   "source": "Ashby · sarvam",
+   "remote": false,
+   "posted": "2026-10-26T06:33:29.694+00:00",
+   "desc": "About the team Sarvam builds Indic-language AI used at population scale. The CPU Infrastructure team runs everything outside the GPU fleet: Kubernetes across Azure, AWS, GCP and Indian sovereign clouds, the network between them, Cloudflare, identity, secrets, observability, cost and the delivery pipeline every product ships through. The team builds and runs what it builds. Engineers own real systems end to end, and every repeated piece of manual work is a candidate for automation. As an AI company, we are building AI agents into our own operations, to plan and review infrastructure changes, triage alerts and handle routine issues, with engineers setting the guardrails. About the role You are an infrastructure engineer whose first instinct is security, and who builds rather than only operates. You have worked on banking, fintech, payments or similarly regulated products, where a misconfiguration is an incident and an audit is routine. Here you set what “secure” means across Sarvam’s infrastructure and build the automation that enforces it, so security is a property of the pipeline rather than a review step. You work closely with the compliance team. This is a hands-on role: most of ",
+   "salary": "",
+   "tags": [],
+   "region": "India",
+   "score": 61,
+   "matched": [
+    "kubernetes",
+    "infrastructure",
+    "observability",
+    "ai"
+   ]
+  },
+  {
+   "title": "Software Development Engineer 2, Model API Platform",
+   "company": "Sarvam",
+   "location": "Bengaluru",
+   "url": "https://jobs.ashbyhq.com/sarvam/0371342b-5cb8-487b-9310-4d0eb5b37f47",
+   "source": "Ashby · sarvam",
+   "remote": false,
+   "posted": "2026-10-13T07:12:53.480+00:00",
+   "desc": "About Sarvam Sarvam is building the bedrock of Sovereign AI for India. The company is developing India's full-stack sovereign AI platform, building across research, models, infrastructure and applications with a singular focus on making AI genuinely work for India. Sarvam works with leading enterprises and public institutions and is backed by Lightspeed, Peak XV and Khosla Ventures. Sarvam partners with India's leading brands, including Tata Capital, SBI Life, CRED, IDFC and LIC. About the role Sarvam's model APIs (ASR, TTS, Vision, LLM, Translate) are how developers and enterprises ship products on our foundation models. The platform handles tens of millions of API calls every day, over HTTP and WebSockets, with metering, billing, prepaid wallets and rate-limiting all part of the same stack. We are hiring a Software Engineer to own major parts of this platform end to end, working closely with the Staff Engineer who leads its architecture. You will take an area such as speech to text pipeline,or text to speech pipeline, and be accountable for its reliability, performance and end-to-end latencies. This role is for someone who is obsessed with latencies, optimizes services and networ",
+   "salary": "",
+   "tags": [],
+   "region": "India",
+   "score": 60,
+   "matched": [
+    "platform",
+    "infrastructure",
+    "llm",
+    "ai"
+   ]
+  },
+  {
    "title": "Senior Software Engineer (YDB Team)",
    "company": "Nebius",
    "location": "Amsterdam",
@@ -297,6 +704,83 @@
     "networking",
     "ai",
     "rag"
+   ]
+  },
+  {
+   "title": "Director – Enterprise Applications, Integration, AI & IT Infrastructure",
+   "company": "Zeta",
+   "location": "Bangalore - DD",
+   "url": "https://jobs.lever.co/zeta/500c585f-65ba-4f6a-b515-7d73680038c3",
+   "source": "Lever · zeta",
+   "remote": false,
+   "posted": "2026-07-17T10:55:13.107000+00:00",
+   "desc": "About Us Build the future of banking. Zeta is a next-generation banking technology company providing cloud-native, fully stackable processing and core banking platforms for issuers. With a focus on scalability, compliance, and innovation, Zeta empowers financial institutions to modernize their technology infrastructure and deliver secure, seamless digital banking experiences. Our Impact and Growth Our impact runs at real-world scale. Today, over 25 million cards are live on Zeta-powered platforms across 7 countries, supported by a passionate team of 1,700+ Zetanauts across India, the US, EMEA, and Asia. Backed by SoftBank Vision Fund, Mastercard, and other reputed strategic investors, we reached a valuation of $2 billion in Jan 1, 2025. Our Product Lines Our focus is on establishing product lines that focus on key outcomes by addressing real customer pain points, modernizing legacy systems, and strengthening core fundamentals. As a result, our systems and platforms support a wide range of banking and payments capabilities, including: Product Description Tachyon Our cloud-native banking stack built for population-scale systems Cipher Our unified authentication platform for secure, h",
+   "salary": "",
+   "tags": [],
+   "region": "India",
+   "score": 57,
+   "matched": [
+    "platform",
+    "infrastructure",
+    "ai"
+   ]
+  },
+  {
+   "title": "Senior Data Engineer",
+   "company": "Paytm",
+   "location": "Noida, Uttar Pradesh",
+   "url": "https://jobs.lever.co/paytm/bc432411-71ae-499e-a1c1-2f96c33c93c5",
+   "source": "Lever · paytm",
+   "remote": false,
+   "posted": "2026-08-26T06:43:09.429000+00:00",
+   "desc": "About Us: Paytm is India's leading mobile payments and financial services distribution company. Pioneer of the mobile QR payments revolution in India, Paytm builds technologies that help small businesses with payments and commerce. Paytm’s mission is to serve half a billion Indians and bring them to the mainstream economy with the help of technology. About the team: We build and run the data platforms that power Paytm's —production Spark / Airflow pipelines, lakehouse (Iceberg on S3, Glue catalog), and OLAP /serving layers (StarRocks and related stacks) consumed by product, operations, data science, and partners. Role & responsibilities: This role is for someone who can own a domain end-to-end in production — not just write jobs, but keep them correct, on SLA, and easy for the next person to run. What you will work with: Core (day-to-day): Spark (Java / Scala / Python), Airflow, AWS (S3, EMR, IAM, Glue), SQL, Parquet / Iceberg, Git + Jenkins / CI In the ecosystem: Kafka, ClickHouse, StarRocks, Athena / Trino, Hive / Glue catalog, Airbyte, DataHub/OpenMetadata Required Skills: 4–7 years of experience in data engineering with a heavy data platform focus. Production experience buildin",
+   "salary": "",
+   "tags": [],
+   "region": "India",
+   "score": 57,
+   "matched": [
+    "platform",
+    "python",
+    "java",
+    "ai"
+   ]
+  },
+  {
+   "title": "Technical Support Engineer II",
+   "company": "Zeta",
+   "location": "Bangalore - DD",
+   "url": "https://jobs.lever.co/zeta/095cff54-0a10-40b2-baa7-199c5e03d092",
+   "source": "Lever · zeta",
+   "remote": false,
+   "posted": "2026-10-27T03:11:17.514000+00:00",
+   "desc": "About Us Build the future of banking. Zeta is a next-generation banking technology company providing cloud-native, fully stackable processing and core banking platforms for issuers. With a focus on scalability, compliance, and innovation, Zeta empowers financial institutions to modernize their technology infrastructure and deliver secure, seamless digital banking experiences. Our impact runs at real-world scale. Today, over 25 million cards are live on Zeta-powered platforms across 7 countries, supported by a passionate team of 1,700+ Zetanauts across India, the US, EMEA, and Asia. Backed by SoftBank Vision Fund, Mastercard, and other reputed strategic investors, we reached a valuation of $2 billion in 2025. Our focus is on establishing product lines that focus on key outcomes by addressing real customer pain points, modernizing legacy systems, and strengthening core fundamentals. As a result, our systems and platforms support a wide range of banking and payments capabilities, including: 1. Tachyon, our cloud-native banking stack built for population-scale systems 2. Cipher, our unified authentication platform for secure, high-volume banking environments 3. Digital Credit as a Serv",
+   "salary": "",
+   "tags": [],
+   "region": "India",
+   "score": 57,
+   "matched": [
+    "platform",
+    "infrastructure",
+    "ai"
+   ]
+  },
+  {
+   "title": "Technical Writer",
+   "company": "Sarvam",
+   "location": "Bengaluru",
+   "url": "https://jobs.ashbyhq.com/sarvam/a0ccec8b-c0da-4394-b29c-f4a98c4e514d",
+   "source": "Ashby · sarvam",
+   "remote": false,
+   "posted": "2026-11-03T06:49:20.002+00:00",
+   "desc": "About Sarvam Sarvam is building the bedrock of Sovereign AI for India. The company is developing India's full-stack sovereign AI platform, building across research, models, infrastructure and applications with a singular focus on making AI genuinely work for India. Sarvam works with leading enterprises and public institutions and is backed by Lightspeed, Peak XV, and Khosla Ventures. Sarvam partners with India's leading brands, including Tata Capital, SBI Life, CRED, IDFC, and LIC. About the Role We’re looking for a technical writer to help people understand what we’re building, how it works and what they can do with it. You’ll work closely with researchers, engineers and product teams to write about the decisions, advances and practical applications behind our work. That could mean explaining how we train a model, developing the story for a product launch or showing developers how to build with our APIs. The role calls for technical curiosity and strong editorial judgement. You should enjoy getting into the details, asking questions until you understand something and finding a clear, compelling way to explain it. You’ll have substantial ownership over what we publish and how we so",
+   "salary": "",
+   "tags": [],
+   "region": "India",
+   "score": 57,
+   "matched": [
+    "platform",
+    "infrastructure",
+    "ai"
    ]
   },
   {
@@ -356,6 +840,26 @@
     "networking",
     "ai",
     "rag"
+   ]
+  },
+  {
+   "title": "Performance Engineer, Inference",
+   "company": "Sarvam",
+   "location": "Bengaluru",
+   "url": "https://jobs.ashbyhq.com/sarvam/7d2faba2-21a1-4a8a-aff5-f708a6959195",
+   "source": "Ashby · sarvam",
+   "remote": false,
+   "posted": "2026-08-10T06:33:05.030+00:00",
+   "desc": "Performance Engineer, Inference Part of Sarvam's Performance Engineering team. We are hiring two specialized performance roles - Inference (this posting) and Kernels (companion posting). They are a vertical stack: the kernels team authors the µs-level GPU code, and the inference team integrates it into a running serving stack and owns the system-level numbers. If your depth genuinely spans both, apply to either and tell us - but most candidates are strongest in one, and we hire for that depth. Location: [Bengaluru / Chennai / Hybrid / On-site] · Team: Performance Engineering · Level: Senior About the team Sarvam serves multiple model families - small and large LLMs, Mixture-of-Experts, Indic ASR & TTS, streaming models and multimodal models - across a multi-node, multi-tenant fleet of Hoppers and Blackwells. The Performance Engineering team owns the numbers the rest of the company plans against: how fast we serve, how much it costs, and how much we get out of every GPU. This team works at the intersection of the serving runtime, the kernel layer, and the SRE org that keeps the fleet alive. About the role You will own Sarvam's production serving path for large distributed models end",
+   "salary": "",
+   "tags": [],
+   "region": "India",
+   "score": 55,
+   "matched": [
+    "distributed",
+    "sre",
+    "llm",
+    "ai"
    ]
   },
   {
@@ -449,6 +953,27 @@
    ]
   },
   {
+   "title": "Engineering Lead - DBA",
+   "company": "Paytm",
+   "location": "Noida, Uttar Pradesh",
+   "url": "https://jobs.lever.co/paytm/fcd36805-3d64-47dd-b72e-a7b96f9d794a",
+   "source": "Lever · paytm",
+   "remote": false,
+   "posted": "2026-08-07T10:10:39.457000+00:00",
+   "desc": "About Us: Paytm is India's leading mobile payments and financial services distribution company. Pioneer of the mobile QR payments revolution in India, Paytm builds technologies that help small businesses with payments and commerce. Paytm’s mission is to serve half a billion Indians and bring them to the mainstream economy with the help of technology. Role Overview We are seeking a Database Engineering Manager (Individual Contributor) with deep expertise in MySQL and strong working knowledge of MongoDB, PostgreSQL, and Cassandra. This role combines hands-on database administration and optimization with strategic ownership of database reliability, automation, and cloud adoption. The candidate will lead by example—driving technical excellence, influencing best practices, and partnering cross-functionally with DevOps, SRE, and product engineering teams to deliver highly available, secure, and scalable database platforms. Key Responsibilities: 1. End-to-End Ownership of MySQL databases in production & staging—availability, performance, and reliability. 2. Architect, manage, and support MongoDB, PostgreSQL, and Cassandra clusters for scale and resilience. 3. Define and enforce backup, re",
+   "salary": "",
+   "tags": [],
+   "region": "India",
+   "score": 54,
+   "matched": [
+    "platform",
+    "sre",
+    "postgres",
+    "mongodb",
+    "ai"
+   ]
+  },
+  {
    "title": "Engineering Manager, Site Reliability Engineering",
    "company": "Baseten",
    "location": "London",
@@ -471,6 +996,23 @@
    ]
   },
   {
+   "title": "Senior Staff Engineer - Site Reliability",
+   "company": "Freshworks",
+   "location": "Hyderabad, in",
+   "url": "https://jobs.smartrecruiters.com/freshworks/744000163810609",
+   "source": "SmartRecruiters · freshworks",
+   "remote": false,
+   "posted": "2026-11-26T06:26:16.357Z",
+   "desc": "",
+   "salary": "",
+   "tags": [],
+   "region": "India",
+   "score": 54,
+   "matched": [
+    "site reliability"
+   ]
+  },
+  {
    "title": "Senior Software Engineer - Python, Data Engineering, AI",
    "company": "Zenoti",
    "location": "Hyderabad, Telangana, India",
@@ -485,6 +1027,26 @@
    "score": 54,
    "matched": [
     "python",
+    "ai"
+   ]
+  },
+  {
+   "title": "Software Development Engineer 3, AI & Application Security",
+   "company": "Sarvam",
+   "location": "Bengaluru",
+   "url": "https://jobs.ashbyhq.com/sarvam/327d0c5d-b58f-4ed3-8df7-555b7ee39a91",
+   "source": "Ashby · sarvam",
+   "remote": false,
+   "posted": "2026-12-02T05:44:19.775+00:00",
+   "desc": "The role This profile combines the Application Security Engineer and AI Security Engineer requisitions into one: it secures Sarvam's products and API platform from code to runtime, and the models and agents behind them. Reports to the Head of Security (CISO) or to Security Engineering Manager. Scope Location and work mode Bengaluru, hybrid. Business hours; pre-release red-team exercises may compress around launch dates. Experience 3–6 years in application security or security engineering, with real development experience. For the AI-leaning requisition, an ML or LLM engineering background fine-tuning, RAG, agents - is preferred over classic pentest experience alone. Must-have skills Secure code review of access checks and data handling, including how applications consume model outputs. SAST and SCA tuning: confirming findings, prioritising fixes, and covering model-serving libraries as well as application code. Web, mobile and API penetration testing - authorisation, business logic and tenant isolation. Threat modelling of data flows and trust boundaries, including model inputs, retrieval and agent tools. AI security testing and evals for prompt injection, sensitive-data leakage an",
+   "salary": "",
+   "tags": [],
+   "region": "India",
+   "score": 54,
+   "matched": [
+    "platform",
+    "llm",
+    "rag",
     "ai"
    ]
   },
@@ -577,6 +1139,23 @@
     "typescript",
     "golang",
     "ai"
+   ]
+  },
+  {
+   "title": "Senior Engineering Manager - Billing Platform",
+   "company": "Freshworks",
+   "location": "Bengaluru, in",
+   "url": "https://jobs.smartrecruiters.com/freshworks/744000163994059",
+   "source": "SmartRecruiters · freshworks",
+   "remote": false,
+   "posted": "2026-11-27T09:21:39.234Z",
+   "desc": "",
+   "salary": "",
+   "tags": [],
+   "region": "India",
+   "score": 52,
+   "matched": [
+    "platform"
    ]
   },
   {
@@ -761,6 +1340,24 @@
    ]
   },
   {
+   "title": "Forward Deployed Engineer",
+   "company": "Paytm",
+   "location": "Bangalore, Karnataka",
+   "url": "https://jobs.lever.co/paytm/7e33e30e-af1e-4f21-ae0c-b91881731bb7",
+   "source": "Lever · paytm",
+   "remote": false,
+   "posted": "2026-10-23T07:50:45.649000+00:00",
+   "desc": "About Us: Paytm is India's leading mobile payments and financial services distribution company. Pioneer of the mobile QR payments revolution in India, Paytm builds technologies that help small businesses with payments and commerce. Paytm’s mission is to serve half a billion Indians and bring them to the mainstream economy with the help of technology. About Team: Pi Agents is Paytm's AI agent platform for businesses. It runs customer journeys across Voice AI, WhatsApp, RCS and SMS, with AI deciding the next best action for each customer. Our Forward Deployed team works directly with clients to take Pi Agents from first POC to production, measured on the business outcomes it delivers. You build and ship Pi Agents solutions that move a client's business outcome, from POC to stable production. You lead the technical side end to end: you decide how the solution is built, make it work in the client's real systems and stand behind it in production. What you will do: Build voice and chat agents (Voice AI, WhatsApp, RCS, SMS) on Pi Agents: prompts, flows, guardrails and evals Design and build multi step, multi channel journeys with branching, retries and contact rules Integrate with client ",
+   "salary": "",
+   "tags": [],
+   "region": "India",
+   "score": 49,
+   "matched": [
+    "platform",
+    "ai"
+   ]
+  },
+  {
    "title": "Senior Solutions Engineer, Enterprise",
    "company": "Vanta",
    "location": "Remote U.S.",
@@ -835,6 +1432,25 @@
    ]
   },
   {
+   "title": "Performance Engineer, Kernels",
+   "company": "Sarvam",
+   "location": "Bengaluru",
+   "url": "https://jobs.ashbyhq.com/sarvam/72783205-b637-4431-9a0e-676a8223b063",
+   "source": "Ashby · sarvam",
+   "remote": false,
+   "posted": "2026-08-10T06:26:37.057+00:00",
+   "desc": "Performance Engineer, Kernels Part of Sarvam's Performance Engineering team. We are hiring two specialized performance roles - Kernels (this posting) and Inference (companion posting). They are a vertical stack: the kernels team authors the µs-level GPU code, and the inference team integrates it into a running serving stack and owns the system-level numbers. If your depth genuinely spans both, apply to either and tell us - but most candidates are strongest in one, and we hire for that depth. Location: [Bengaluru / Chennai / Hybrid / On-site] · Team: Performance Engineering · Level: Senior About the team Sarvam serves multiple model families - small and large LLMs, Mixture-of-Experts, streaming Indic ASR, and multimodal - across a multi-node, multi-tenant fleet on H100 / H200 / B200. The Performance Engineering team owns the numbers the rest of the company plans against: how fast we serve, how much it costs, and how much we get out of every GPU. This team works at the intersection of the serving runtime, the kernel layer, and the SRE org that keeps the fleet alive. About the role You will own the kernel layer. Where stock libraries - cuBLAS, cuDNN, FlashAttention, out-of-the-box Tri",
+   "salary": "",
+   "tags": [],
+   "region": "India",
+   "score": 48,
+   "matched": [
+    "sre",
+    "llm",
+    "ai"
+   ]
+  },
+  {
    "title": "Software Engineer, Integrations Platform, Vanta For Government (V4G)",
    "company": "Vanta",
    "location": "Remote U.S.",
@@ -886,22 +1502,19 @@
    "matched": []
   },
   {
-   "title": "Senior Manager, Software Engineering - AI Developer Productivity (Dev Agents and SRE AI)",
-   "company": "Samsara",
-   "location": "Remote - US",
-   "url": "https://www.samsara.com/company/careers/roles/8374911?gh_jid=8374911",
-   "source": "Greenhouse · samsara",
-   "remote": true,
-   "posted": "2026-12-02T10:47:46-05:00",
+   "title": "Senior Support Engineer",
+   "company": "GitLab",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8692874002",
+   "source": "Greenhouse · gitlab",
+   "remote": false,
+   "posted": "2026-11-06T15:25:07-05:00",
    "desc": "",
    "salary": "",
    "tags": [],
-   "region": "Remote (global)",
+   "region": "India",
    "score": 48,
-   "matched": [
-    "sre",
-    "ai"
-   ]
+   "matched": []
   },
   {
    "title": "Security Engineer, Infrastructure Security",
@@ -957,6 +1570,41 @@
    "score": 47,
    "matched": [
     "platform",
+    "ai"
+   ]
+  },
+  {
+   "title": "Software Development Engineer 3, Governance, Risk and Compliance",
+   "company": "Sarvam",
+   "location": "Bengaluru",
+   "url": "https://jobs.ashbyhq.com/sarvam/b0ece9d4-b18a-4847-aa25-7b7b05982961",
+   "source": "Ashby · sarvam",
+   "remote": false,
+   "posted": "2026-12-02T05:50:42.640+00:00",
+   "desc": "The role Two hires who own certifications, privacy and client assurance. The first is a GRC Analyst or Manager. The second is privacy-leaning and grows into the Data Protection Officer that DPDP requires. Together they turn Sarvam's security posture into evidence a bank, a ministry or an EU buyer can accept. Team and reporting Both report to the Head of Security (CISO), and work with Legal, the external audit partner and the compliance-platform vendor (Scrut). The privacy hire is expected to be named Data Protection Officer once the DPDP function is stood up. No direct reports at Analyst level; the Manager level may take a small team. Scope Location and work mode Bengaluru, hybrid. Business hours, with occasional calls with EU and US clients or auditors. Experience 5+ years in information-security GRC, audit or privacy at a technology company. Has taken at least one organisation through SOC 2 Type II or ISO 27001 end to end. Must-have skills Compliance management: mapping SOC 2, ISO 27001, ISO 42001 and DPDP requirements to controls and tracking gaps. Control testing and evidence collection. Audit and certification readiness, including coordinating auditor requests and stakeholder ",
+   "salary": "",
+   "tags": [],
+   "region": "India",
+   "score": 47,
+   "matched": [
+    "platform"
+   ]
+  },
+  {
+   "title": "Software Development Engineer 2, IT Security",
+   "company": "Sarvam",
+   "location": "Bengaluru",
+   "url": "https://jobs.ashbyhq.com/sarvam/717a3d3c-29b0-4d3e-b8f3-6cec938c0c87",
+   "source": "Ashby · sarvam",
+   "remote": false,
+   "posted": "2026-12-02T06:31:00.737+00:00",
+   "desc": "The role This role owns identity, device trust and email security for a distributed, Mac-first workforce, working hand in hand with IT Operations. This is the person who decides what good looks like for corporate identity and endpoints at Sarvam, and then makes the tooling enforce it. Team and reporting Reports to the Head of Security (CISO). Works day to day with the IT Operations team — helpdesk, device provisioning, MDM and SaaS administration. No direct reports; the role is an individual contributor with decision authority over the corporate identity, endpoint and email control set. Location and work mode Bengaluru, hybrid. No shifts. Occasional out-of-hours work for incident response or a rollout cutover. Experience 5+ years in IT security or corporate security engineering, at least 2 of them owning identity or endpoint security for a company of 150–500 people. Must-have skills Identity and access security: SSO, MFA, conditional access, joiner-mover-leaver and access reviews. Endpoint security for a Mac-first fleet: MDM policy, disk encryption, hardening baselines and EDR. Email and collaboration security: phishing protection, DMARC/DKIM/SPF, and safe-sharing controls for Goog",
+   "salary": "",
+   "tags": [],
+   "region": "India",
+   "score": 47,
+   "matched": [
+    "distributed",
     "ai"
    ]
   },
@@ -1116,8 +1764,65 @@
    "score": 46,
    "matched": [
     "kubernetes",
-    "microservices",
     "java",
+    "microservices",
+    "ai"
+   ]
+  },
+  {
+   "title": "DevSecOps Engineer II",
+   "company": "Zeta",
+   "location": "Hyderabad",
+   "url": "https://jobs.lever.co/zeta/a83bd184-4c9b-42b8-a6d4-7be310774a6a",
+   "source": "Lever · zeta",
+   "remote": false,
+   "posted": "2024-08-19T10:45:52.396000+00:00",
+   "desc": "About us: Build the future of banking. Zeta is a next-generation banking technology company providing cloud-native, fully stackable processing and core banking platforms for issuers. With a focus on scalability, compliance, and innovation, Zeta empowers financial institutions to modernize their technology infrastructure and deliver secure, seamless digital banking experiences. Our impact runs at real-world scale. Today, over 25 million cards are live on Zeta-powered platforms across 7 countries, supported by a passionate team of 1,700+ Zetanauts across India, the US, EMEA, and Asia. Backed by SoftBank Vision Fund, Mastercard, and other reputed strategic investors, we reached a valuation of $2 billion in 2025. Our focus is on establishing product lines that focus on key outcomes by addressing real customer pain points, modernizing legacy systems, and strengthening core fundamentals. As a result, our systems and platforms support a wide range of banking and payments capabilities, including: 1. Tachyon, our cloud-native banking stack built for population-scale systems 2. Cipher, our unified authentication platform for secure, high-volume banking environments 3. Digital Credit as a Ser",
+   "salary": "",
+   "tags": [],
+   "region": "India",
+   "score": 45,
+   "matched": [
+    "platform",
+    "infrastructure",
+    "ai"
+   ]
+  },
+  {
+   "title": "Manager Data Reliability Engineering",
+   "company": "Zeta",
+   "location": "Hyderabad",
+   "url": "https://jobs.lever.co/zeta/32ea9654-98a8-445b-98ef-e6ada520d35a",
+   "source": "Lever · zeta",
+   "remote": false,
+   "posted": "2025-08-26T06:52:30.287000+00:00",
+   "desc": "About Zeta: Build the future of banking. Zeta is a next-generation banking technology company providing cloud-native, fully stackable processing and core banking platforms for issuers. With a focus on scalability, compliance, and innovation, Zeta empowers financial institutions to modernize their technology infrastructure and deliver secure, seamless digital banking experiences. Our impact runs at real-world scale. Today, over 25 million cards are live on Zeta-powered platforms across 7 countries, supported by a passionate team of 1,700+ Zetanauts across India, the US, EMEA, and Asia. Backed by SoftBank Vision Fund, Mastercard, and other reputed strategic investors, we reached a valuation of $2 billion in 2025. Our focus is on establishing product lines that focus on key outcomes by addressing real customer pain points, modernizing legacy systems, and strengthening core fundamentals. As a result, our systems and platforms support a wide range of banking and payments capabilities, including: 1. Tachyon, our cloud-native banking stack built for population-scale systems 2. Cipher, our unified authentication platform for secure, high-volume banking environments 3. Digital Credit as a S",
+   "salary": "",
+   "tags": [],
+   "region": "India",
+   "score": 45,
+   "matched": [
+    "platform",
+    "infrastructure",
+    "ai"
+   ]
+  },
+  {
+   "title": "Product Security Engineer II",
+   "company": "Zeta",
+   "location": "Hyderabad",
+   "url": "https://jobs.lever.co/zeta/e21ca17d-7bf2-4781-94bb-bcfc8943aae0",
+   "source": "Lever · zeta",
+   "remote": false,
+   "posted": "2026-07-21T11:10:26.543000+00:00",
+   "desc": "About us: Build the future of banking. Zeta is a next-generation banking technology company providing cloud-native, fully stackable processing and core banking platforms for issuers. With a focus on scalability, compliance, and innovation, Zeta empowers financial institutions to modernize their technology infrastructure and deliver secure, seamless digital banking experiences. Our impact runs at real-world scale. Today, over 25 million cards are live on Zeta-powered platforms across 7 countries, supported by a passionate team of 1,700+ Zetanauts across India, the US, EMEA, and Asia. Backed by SoftBank Vision Fund, Mastercard, and other reputed strategic investors, we reached a valuation of $2 billion in 2025. Our focus is on establishing product lines that focus on key outcomes by addressing real customer pain points, modernizing legacy systems, and strengthening core fundamentals. As a result, our systems and platforms support a wide range of banking and payments capabilities, including: 1. Tachyon, our cloud-native banking stack built for population-scale systems 2. Cipher, our unified authentication platform for secure, high-volume banking environments 3. Digital Credit as a Ser",
+   "salary": "",
+   "tags": [],
+   "region": "India",
+   "score": 45,
+   "matched": [
+    "platform",
+    "infrastructure",
     "ai"
    ]
   },
@@ -1165,6 +1870,25 @@
    "region": "Remote (global)",
    "score": 45,
    "matched": []
+  },
+  {
+   "title": "Technical Support Engineer I/II",
+   "company": "Zeta",
+   "location": "Hyderabad",
+   "url": "https://jobs.lever.co/zeta/d7608271-a46f-4783-b5a9-05737398d320",
+   "source": "Lever · zeta",
+   "remote": false,
+   "posted": "2026-11-19T10:40:38.923000+00:00",
+   "desc": "About us: Build the future of banking. Zeta is a next-generation banking technology company providing cloud-native, fully stackable processing and core banking platforms for issuers. With a focus on scalability, compliance, and innovation, Zeta empowers financial institutions to modernize their technology infrastructure and deliver secure, seamless digital banking experiences. Our impact runs at real-world scale. Today, over 25 million cards are live on Zeta-powered platforms across 7 countries, supported by a passionate team of 1,700+ Zetanauts across India, the US, EMEA, and Asia. Backed by SoftBank Vision Fund, Mastercard, and other reputed strategic investors, we reached a valuation of $2 billion in 2025. Our focus is on establishing product lines that focus on key outcomes by addressing real customer pain points, modernizing legacy systems, and strengthening core fundamentals. As a result, our systems and platforms support a wide range of banking and payments capabilities, including: 1. Tachyon, our cloud-native banking stack built for population-scale systems 2. Cipher, our unified authentication platform for secure, high-volume banking environments 3. Digital Credit as a Ser",
+   "salary": "",
+   "tags": [],
+   "region": "India",
+   "score": 45,
+   "matched": [
+    "platform",
+    "infrastructure",
+    "ai"
+   ]
   },
   {
    "title": "Customer Experience Engineering ",
@@ -1216,23 +1940,6 @@
    ]
   },
   {
-   "title": "Senior Software Engineer - Data Platform",
-   "company": "Samsara",
-   "location": "Remote - US",
-   "url": "https://www.samsara.com/company/careers/roles/8141959?gh_jid=8141959",
-   "source": "Greenhouse · samsara",
-   "remote": true,
-   "posted": "2026-12-09T20:39:21-05:00",
-   "desc": "",
-   "salary": "",
-   "tags": [],
-   "region": "Remote (global)",
-   "score": 45,
-   "matched": [
-    "platform"
-   ]
-  },
-  {
    "title": "Senior Staff Software Engineer (Distributed Filesystem)",
    "company": "Druva",
    "location": "Pune",
@@ -1247,6 +1954,25 @@
    "score": 45,
    "matched": [
     "distributed"
+   ]
+  },
+  {
+   "title": "Lead Security Engineer (Data Protection)- PML",
+   "company": "Paytm",
+   "location": "Noida, Uttar Pradesh",
+   "url": "https://jobs.lever.co/paytm/1b0de79c-1e07-4719-8afc-e0a3d117753e",
+   "source": "Lever · paytm",
+   "remote": false,
+   "posted": "2026-08-21T12:15:42.795000+00:00",
+   "desc": "About Us: Paytm is India’s largest digital payments and financial services platform, leading the mobile QR revolution. We power millions of businesses and individuals, and we’re building scalable, resilient systems to serve half a billion Indians and beyond. Here at Paytm, technology isn't just about keeping up, it's about building the future. We believe the next generation of engineers must not only scale systems to billions but also leverage AI and GPT tools to accelerate innovation. Role Overview: We are seeking an experienced Data Protection Lead, who will be responsible for overseeing the organization's data protection strategy and ensuring compliance with Indian laws such as the Information Technology Act, 2000, and the Personal Data Protection Bill. The DPPM will work closely with DPO and regulatory authorities to ensure that sensitive data is processed securely and ethically. This role is crucial in safeguarding our digital assets and maintaining compliance with industry standards and law. Key Responsibilities: 1. Legal Compliance: Ensure adherence to data protection laws, including local DPDPA, IT Act and international regulations like GDPR. 2. Policy Development: Formulat",
+   "salary": "",
+   "tags": [],
+   "region": "India",
+   "score": 44,
+   "matched": [
+    "platform",
+    "rag",
+    "ai"
    ]
   },
   {
@@ -1397,11 +2123,11 @@
    "region": "Remote (global)",
    "score": 44,
    "matched": [
-    "java",
     "docker",
+    "java",
     "typescript",
-    "api gateway",
     "llm",
+    "api gateway",
     "ai",
     "rag"
    ]
@@ -1510,6 +2236,21 @@
    "source": "Greenhouse · gitlab",
    "remote": false,
    "posted": "2026-12-03T06:36:18-05:00",
+   "desc": "",
+   "salary": "",
+   "tags": [],
+   "region": "India",
+   "score": 43,
+   "matched": []
+  },
+  {
+   "title": "Lead - Business Systems Services ",
+   "company": "Freshworks",
+   "location": "Bengaluru, in",
+   "url": "https://jobs.smartrecruiters.com/freshworks/744000164960599",
+   "source": "SmartRecruiters · freshworks",
+   "remote": false,
+   "posted": "2026-12-03T06:56:46.822Z",
    "desc": "",
    "salary": "",
    "tags": [],
@@ -1726,6 +2467,23 @@
    ]
   },
   {
+   "title": "Security Engineer 2",
+   "company": "Fampay",
+   "location": "Bengaluru",
+   "url": "https://jobs.lever.co/fampay/df8548ac-a0e4-4cd6-a97c-427231b4b3e9",
+   "source": "Lever · fampay",
+   "remote": false,
+   "posted": "2024-08-29T19:56:06.350000+00:00",
+   "desc": "About Fam (previously FamPay) Fam is India’s first payments app for everyone above 11. FamApp helps make online and offline payments through UPI and FamCard. We are on a mission to raise a new, financially aware generation, and drive 250 million+ young users in India to kickstart their financial journey super early in their life. We’re reimagining how the next generation experiences fintech—going beyond payments to build a lifestyle brand that blends money, identity, and everyday experiences into one seamless, intuitive journey. Founded in 2019 by IIT Roorkee alumni, Fam is backed by some of the most respected investors around the world like Elevation Capital, Y-Combinator, Peak XV (Sequoia Capital) India, Venture Highway, Global Founder’s Capital and the likes of Kunal Shah, Amrish Rao as angel investors. About this Role Join Us as a Cyber Guardian at Fam! At Fam, we're looking for someone who thinks like a hacker but works for the good guys—someone who's obsessed with ensuring ZERO vulnerabilities in our technology. As a key member of our security and compliance team, you’ll be the first line of defense, protecting our users' data, money, and identity. Your mission? Keep our digi",
+   "salary": "",
+   "tags": [],
+   "region": "India",
+   "score": 40,
+   "matched": [
+    "ai"
+   ]
+  },
+  {
    "title": "Software Development Engineer III Data",
    "company": "Meesho",
    "location": "Bangalore, Karnataka",
@@ -1734,6 +2492,23 @@
    "remote": false,
    "posted": "2025-08-04T08:11:47.866000+00:00",
    "desc": "When 5% of Indian households shop with us, it’s important to build data-backed, resilient systems to manage millions of orders every day. We’ve done this – with zero downtime! 😎 Sounds impossible? Well, that’s the kind of Engineering muscle that has helped Meesho become the e-commerce giant that it is today. We value speed over perfection, and see failures as opportunities to become better. We’ve taken steps to inculcate a strong ‘Founder’s Mindset’ across our engineering teams, making us grow and move fast. We place special emphasis on the continuous growth of each team member - and we do this with regular 1-1s and open communication. Tech Culture We have a unique tech culture where engineers are seen as problem solvers. The engineering org is divided into multiple pods and each pod is aligned to a particular business theme. It is a culture driven by logical debates & arguments rather than authority. At Meesho, you get to solve hard technical problems at scale as well as have a significant impact on the lives of millions of entrepreneurs. You are expected to contribute to the Solutioning of product problems as well as challenge existing solutions. Meesho’s user base has grown 4x i",
+   "salary": "",
+   "tags": [],
+   "region": "India",
+   "score": 40,
+   "matched": [
+    "ai"
+   ]
+  },
+  {
+   "title": "QA Engineer- 1",
+   "company": "Fampay",
+   "location": "Bengaluru",
+   "url": "https://jobs.lever.co/fampay/8b4517b2-b038-4f57-b7ef-d2cc8ee588f7",
+   "source": "Lever · fampay",
+   "remote": false,
+   "posted": "2026-01-14T15:18:30.406000+00:00",
+   "desc": "About Fam (previously FamPay) Fam is India’s first payments app for everyone above 11. FamApp helps make online and offline payments through UPI and FamCard. We are on a mission to raise a new, financially aware generation, and drive 250 million+ young users in India to kickstart their financial journey super early in their life. We’re reimagining how the next generation experiences fintech—going beyond payments to build a lifestyle brand that blends money, identity, and everyday experiences into one seamless, intuitive journey. Founded in 2019 by IIT Roorkee alumni, Fam is backed by some of the most respected investors around the world like Elevation Capital, Y-Combinator, Peak XV (Sequoia Capital) India, Venture Highway, Global Founder’s Capital and the likes of Kunal Shah, Amrish Rao as angel investors. About this Role Our team is looking for builders of the 1st order, who are detail oriented and passionate about the quality and is enthusiastic about the new cutting edge technologies offered to users. An anti-OK approach. You hate good enough. You understand that an OK service and an OK experience may lead to customer satisfaction, but that’s never enough. Instead, you focus on ",
    "salary": "",
    "tags": [],
    "region": "India",
@@ -1888,6 +2663,21 @@
    ]
   },
   {
+   "title": "Lead Software Engineer - Full Stack",
+   "company": "Freshworks",
+   "location": "Chennai, in",
+   "url": "https://jobs.smartrecruiters.com/freshworks/744000150608630",
+   "source": "SmartRecruiters · freshworks",
+   "remote": false,
+   "posted": "2026-09-21T07:10:07.304Z",
+   "desc": "",
+   "salary": "",
+   "tags": [],
+   "region": "India",
+   "score": 38,
+   "matched": []
+  },
+  {
    "title": "fraud analytics engineer",
    "company": "Cred",
    "location": "bengaluru",
@@ -1935,23 +2725,6 @@
    "matched": []
   },
   {
-   "title": "Senior Manager, Software Engineering, Infrastructure",
-   "company": "Samsara",
-   "location": "Remote - US",
-   "url": "https://www.samsara.com/company/careers/roles/8148638?gh_jid=8148638",
-   "source": "Greenhouse · samsara",
-   "remote": true,
-   "posted": "2026-12-02T10:47:46-05:00",
-   "desc": "",
-   "salary": "",
-   "tags": [],
-   "region": "Remote (global)",
-   "score": 38,
-   "matched": [
-    "infrastructure"
-   ]
-  },
-  {
    "title": "Senior Software Engineer I/II - Infrastructure",
    "company": "Samsara",
    "location": "Remote - US",
@@ -1987,6 +2760,21 @@
     "typescript",
     "ai"
    ]
+  },
+  {
+   "title": "Staff Engineer - Full Stack",
+   "company": "Freshworks",
+   "location": "Chennai, in",
+   "url": "https://jobs.smartrecruiters.com/freshworks/744000154351019",
+   "source": "SmartRecruiters · freshworks",
+   "remote": false,
+   "posted": "2026-10-08T06:17:26.279Z",
+   "desc": "",
+   "salary": "",
+   "tags": [],
+   "region": "India",
+   "score": 37,
+   "matched": []
   },
   {
    "title": "Staff Software Engineer - SRE",
@@ -2040,8 +2828,8 @@
    "matched": [
     "infrastructure",
     "site reliability",
-    "ai",
-    "rag"
+    "rag",
+    "ai"
    ]
   },
   {
@@ -2062,8 +2850,8 @@
    "matched": [
     "platform",
     "infrastructure",
-    "ai",
-    "rag"
+    "rag",
+    "ai"
    ]
   },
   {
@@ -2646,8 +3434,8 @@
    "score": 30,
    "matched": [
     "infrastructure",
-    "ai",
-    "rag"
+    "rag",
+    "ai"
    ]
   },
   {
@@ -2928,8 +3716,8 @@
    "region": "Remote (global)",
    "score": 29,
    "matched": [
-    "grafana",
-    "observability"
+    "observability",
+    "grafana"
    ]
   },
   {
@@ -3074,6 +3862,25 @@
    "matched": [
     "kubernetes",
     "platform"
+   ]
+  },
+  {
+   "title": "Embedded Infrastructure Engineer",
+   "company": "Sarvam",
+   "location": "Delhi",
+   "url": "https://jobs.ashbyhq.com/sarvam/b2201b5e-1e96-497a-962c-bca1768f75fd",
+   "source": "Ashby · sarvam",
+   "remote": false,
+   "posted": "2026-04-17T12:01:22.644+00:00",
+   "desc": "About Sarvam Sarvam is building the bedrock of Sovereign AI for India. The company is developing India's full-stack sovereign AI platform, building across research, models, infrastructure and applications with a singular focus on making AI genuinely work for India. Sarvam works with leading enterprises and public institutions and is backed by Lightspeed, Peak XV, and Khosla Ventures. Sarvam partners with India's leading brands, including Tata Capital, SBI Life, CRED, IDFC, and LIC. About the Role Embedded Infrastructure Engineers design, build, and maintain the data infrastructure that underpins AI system deployments at client sites. You work alongside Embedded Data Scientists and Strategic Deployment Engineers to ensure that terabyte-scale datasets can be ingested, stored, queried, and served to AI reasoning engines reliably and performantly. This means building and operating data platforms that handle terabyte-scale persistent data stores and sustained large daily ingestion volumes across structured records, documents, imagery, audio, and geospatial data. You will design and maintain the databases, object stores, ingestion pipelines, and processing layers that make this possible.",
+   "salary": "",
+   "tags": [],
+   "region": "Other",
+   "score": 28,
+   "matched": [
+    "platform",
+    "infrastructure",
+    "ai"
    ]
   },
   {
@@ -3534,8 +4341,8 @@
    "region": "Europe",
    "score": 27,
    "matched": [
-    "grafana",
     "observability",
+    "grafana",
     "ai"
    ]
   },
@@ -3580,12 +4387,12 @@
    "matched": [
     "kubernetes",
     "platform",
-    "java",
-    "docker",
     "microservices",
+    "docker",
+    "java",
     "postgres",
     "llm",
-    "redis"
+    "ai"
    ]
   },
   {
@@ -3686,6 +4493,21 @@
    ]
   },
   {
+   "title": "Solution Architect",
+   "company": "Freshworks",
+   "location": "Chennai, in",
+   "url": "https://jobs.smartrecruiters.com/freshworks/744000142843669",
+   "source": "SmartRecruiters · freshworks",
+   "remote": false,
+   "posted": "2026-08-11T10:35:50.018Z",
+   "desc": "",
+   "salary": "",
+   "tags": [],
+   "region": "India",
+   "score": 26,
+   "matched": []
+  },
+  {
    "title": "Software Engineer - Solutions Engineering",
    "company": "Canonical",
    "location": "Home based - Worldwide",
@@ -3767,8 +4589,8 @@
    "score": 25,
    "matched": [
     "infrastructure",
-    "ai",
-    "rag"
+    "rag",
+    "ai"
    ]
   },
   {
@@ -3786,8 +4608,8 @@
    "score": 25,
    "matched": [
     "infrastructure",
-    "ai",
-    "rag"
+    "rag",
+    "ai"
    ]
   },
   {
@@ -3804,8 +4626,8 @@
    "region": "Europe",
    "score": 25,
    "matched": [
-    "grafana",
-    "observability"
+    "observability",
+    "grafana"
    ]
   },
   {
@@ -3822,8 +4644,8 @@
    "region": "Europe",
    "score": 25,
    "matched": [
-    "grafana",
-    "observability"
+    "observability",
+    "grafana"
    ]
   },
   {
@@ -3875,25 +4697,10 @@
    "matched": []
   },
   {
-   "title": "Manager II, Software Engineering",
+   "title": "Sr. Software Engineer I",
    "company": "Samsara",
    "location": "Remote - US",
-   "url": "https://www.samsara.com/company/careers/roles/8180693?gh_jid=8180693",
-   "source": "Greenhouse · samsara",
-   "remote": true,
-   "posted": "2026-12-02T10:47:46-05:00",
-   "desc": "",
-   "salary": "",
-   "tags": [],
-   "region": "Remote (global)",
-   "score": 25,
-   "matched": []
-  },
-  {
-   "title": "Software Engineer II",
-   "company": "Samsara",
-   "location": "Remote - US",
-   "url": "https://www.samsara.com/company/careers/roles/8223645?gh_jid=8223645",
+   "url": "https://www.samsara.com/company/careers/roles/7985175?gh_jid=7985175",
    "source": "Greenhouse · samsara",
    "remote": true,
    "posted": "2026-12-02T10:47:46-05:00",
@@ -4355,21 +5162,6 @@
    "matched": []
   },
   {
-   "title": "Senior Solutions Architect",
-   "company": "GitLab",
-   "location": "Remote, South Korea",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8783485002",
-   "source": "Greenhouse · gitlab",
-   "remote": true,
-   "posted": "2026-11-06T15:25:07-05:00",
-   "desc": "",
-   "salary": "",
-   "tags": [],
-   "region": "Remote (global)",
-   "score": 23,
-   "matched": []
-  },
-  {
    "title": "Senior Solutions Architect - Japan",
    "company": "GitLab",
    "location": "Remote, Japan",
@@ -4452,21 +5244,6 @@
    "matched": [
     "platform"
    ]
-  },
-  {
-   "title": "Senior Support Engineer",
-   "company": "GitLab",
-   "location": "Remote, South Korea",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8692880002",
-   "source": "Greenhouse · gitlab",
-   "remote": true,
-   "posted": "2026-11-25T20:33:55-05:00",
-   "desc": "",
-   "salary": "",
-   "tags": [],
-   "region": "Remote (global)",
-   "score": 23,
-   "matched": []
   },
   {
    "title": "Applied AI Engineer, Startups (Korean-speaking)",
@@ -4573,6 +5350,21 @@
    "source": "Greenhouse · druva",
    "remote": true,
    "posted": "2026-12-09T16:53:59-05:00",
+   "desc": "",
+   "salary": "",
+   "tags": [],
+   "region": "Remote (global)",
+   "score": 23,
+   "matched": []
+  },
+  {
+   "title": "Senior Data Engineer",
+   "company": "Samsara",
+   "location": "Remote - US",
+   "url": "https://www.samsara.com/company/careers/roles/7922530?gh_jid=7922530",
+   "source": "Greenhouse · samsara",
+   "remote": true,
+   "posted": "2026-12-09T20:34:33-05:00",
    "desc": "",
    "salary": "",
    "tags": [],
@@ -4702,8 +5494,8 @@
    "score": 22,
    "matched": [
     "infrastructure",
-    "ai",
-    "rag"
+    "rag",
+    "ai"
    ]
   },
   {
@@ -4756,8 +5548,8 @@
    "score": 22,
    "matched": [
     "infrastructure",
-    "ai",
-    "rag"
+    "rag",
+    "ai"
    ]
   },
   {

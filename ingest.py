@@ -142,6 +142,22 @@ def src_ashby(tokens):
                             salary="", tags=[]))
     return out
 
+def src_smartrec(tokens):
+    out = []
+    for tok in tokens:
+        try:
+            d = jget(f"https://api.smartrecruiters.com/v1/companies/{tok}/postings?limit=100")
+        except Exception:
+            continue
+        for j in d.get("content", []):
+            loc = j.get("location") or {}
+            out.append(dict(title=j.get("name"), company=(j.get("company") or {}).get("name") or tok.title(),
+                            location=", ".join(filter(None, [loc.get("city"), loc.get("country")])),
+                            url=f"https://jobs.smartrecruiters.com/{tok}/{j.get('id')}",
+                            source=f"SmartRecruiters · {tok}", remote=bool(loc.get("remote")),
+                            posted=iso(j.get("releasedDate")), desc="", salary="", tags=[]))
+    return out
+
 def src_lever(tokens):
     out = []
     for tok in tokens:
@@ -162,10 +178,46 @@ def src_lever(tokens):
 # Each token was probed for a non-empty board before being added.
 GH = ["druva", "zenoti", "hackerrank", "gitlab", "samsara", "stripe", "cloudflare", "hashicorp",
       "canonical", "datadog", "confluent", "grafanalabs", "cockroachlabs", "neondatabase",
-      "supabase", "retool", "vercel", "databricks", "docker"]
-ASHBY = ["atlan", "navi", "ramp", "openai", "linear", "vanta", "replit", "posthog", "modal",
+      "supabase", "retool", "vercel", "databricks", "docker",
+      # Indian boards that answered a token probe (phonepe/flipkart/swiggy etc. publish nothing public)
+      "druva", "zenoti", "hackerrank"]
+ASHBY = ["sarvam", "atlan", "navi", "ramp", "openai", "linear", "vanta", "replit", "posthog", "modal",
          "together", "baseten", "clerk"]
-LEVER = ["meesho", "cred"]
+SMARTREC = ["freshworks"]
+LEVER = ["paytm", "zeta", "fampay", "meesho", "cred"]
+
+# Optional: aggregators that resell LinkedIn/Indeed-style inventory behind a free key.
+# They stay inert until the keys exist, rather than failing every run.
+def src_adzuna():
+    app_id, app_key = os.environ.get("ADZUNA_APP_ID"), os.environ.get("ADZUNA_APP_KEY")
+    if not (app_id and app_key):
+        raise RuntimeError("no ADZUNA_APP_ID/ADZUNA_APP_KEY set - skipping")
+    out = []
+    for page in (1, 2):
+        url = (f"https://api.adzuna.com/v1/api/jobs/in/search/{page}"
+               f"?app_id={app_id}&app_key={app_key}&results_per_page=50&content-type=application/json"
+               f"&what=platform%20engineer")
+        for j in jget(url).get("results", []):
+            out.append(dict(title=j.get("title"), company=(j.get("company") or {}).get("display_name"),
+                            location=(j.get("location") or {}).get("display_name") or "India",
+                            url=j.get("redirect_url"), source="Adzuna (India)", remote=False,
+                            posted=iso(j.get("created")), desc=clean(j.get("description"))[:1200],
+                            salary="", tags=[]))
+    return out
+
+def src_jooble():
+    key = os.environ.get("JOOBLE_KEY")
+    if not key:
+        raise RuntimeError("no JOOBLE_KEY set - skipping")
+    import urllib.request as _u
+    body = json.dumps({"keywords": "kubernetes platform engineer", "location": "Bengaluru", "page": "1"}).encode()
+    req = _u.Request(f"https://jooble.org/api/{key}", data=body,
+                     headers={"Content-Type": "application/json", **UA})
+    d = json.loads(_u.urlopen(req, timeout=TIMEOUT).read())
+    return [dict(title=j.get("title"), company=j.get("company"), location=j.get("location") or "",
+                 url=j.get("link"), source="Jooble", remote=False, posted=iso(j.get("updated")),
+                 desc=clean(j.get("snippet"))[:1200], salary=j.get("salary") or "", tags=[])
+            for j in d.get("jobs", [])]
 
 # ---------------------------------------------------------------- scoring
 US_ONLY = ["us only", "usa only", "united states only", "us-remote", "must be located in the us",
@@ -239,6 +291,8 @@ def main():
         ("Jobicy", src_jobicy), ("RemoteOK", src_remoteok), ("WeWorkRemotely", src_wwr),
         ("Greenhouse", lambda: src_greenhouse(GH)), ("Ashby", lambda: src_ashby(ASHBY)),
         ("Lever", lambda: src_lever(LEVER)),
+        ("SmartRecruiters", lambda: src_smartrec(SMARTREC)),
+        ("Adzuna", src_adzuna), ("Jooble", src_jooble),
     ]
     all_jobs, stats = [], {}
     for name, fn in sources:
