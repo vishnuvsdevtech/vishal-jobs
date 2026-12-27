@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-26T08:53:21+00:00",
+ "generated_at": "2026-12-27T09:09:31+00:00",
  "profile": "Vishal John Varghese",
- "total_fetched": 5997,
- "total_unique": 4005,
+ "total_fetched": 6006,
+ "total_unique": 4019,
  "total_matched": 286,
  "sources": {
   "Remotive": {
    "ok": true,
-   "count": 12,
+   "count": 11,
    "secs": 0.1
   },
   "Arbeitnow": {
@@ -28,32 +28,32 @@
   "RemoteOK": {
    "ok": true,
    "count": 100,
-   "secs": 0.5
+   "secs": 1.1
   },
   "WeWorkRemotely": {
    "ok": true,
    "count": 25,
-   "secs": 0.6
+   "secs": 0.1
   },
   "Greenhouse": {
    "ok": true,
-   "count": 3624,
-   "secs": 2.4
+   "count": 3634,
+   "secs": 1.2
   },
   "Ashby": {
    "ok": true,
    "count": 1410,
-   "secs": 1.3
+   "secs": 0.9
   },
   "Lever": {
    "ok": true,
    "count": 306,
-   "secs": 4.1
+   "secs": 7.7
   },
   "SmartRecruiters": {
    "ok": true,
    "count": 100,
-   "secs": 0.5
+   "secs": 0.3
   },
   "Adzuna": {
    "ok": false,
@@ -106,7 +106,33 @@
     "linux",
     "helm",
     "dns",
-    "ansible",
+    "ai",
+    "ansible"
+   ]
+  },
+  {
+   "title": "(Senior/Staff) Platform Engineer",
+   "company": "Duna",
+   "location": "Remote (Europe)",
+   "url": "https://www.arbeitnow.nl/jobs/companies/duna/remote-senior-staff-platform-engineer-450411",
+   "source": "Arbeitnow",
+   "remote": false,
+   "posted": "2026-12-27T06:40:21+00:00",
+   "desc": "At Duna, we see the company as the second product we're building and are continually working to create a transparent, ambitious culture. We want this to be the place where you do your best work. Our mission is to redefine identity for the global economy. We're backed by world-class investors including CapitalG and Index Ventures, as well as founders and executives from companies like Stripe, Adyen, Notion, Remote, Qonto, Framer, Anthropic, Mollie, OpenAI and Goldman Sachs. Duna's infrastructure is part of the product. Enterprise customers buy our reliability, security posture and auditability, not just our features. WHAT YOU'LL BE DOING IN THIS ROLE Own and evolve our cloud platform: AWS, Kubernetes, networking, Terraform, CI/CD and observability Shape how our engineers build and ship, from local setups and preview environments to deploys, so the safe path is also the fast one Lead incidents calmly, find the root cause and make sure the fix holds Turn recurring manual work into automation and self-service tools that engineers actually use Help the team run AI agents in engineering safely, with the sandboxes and guardrails that make it possible WHAT WE'RE LOOKING FOR Senior experien",
+   "salary": "",
+   "tags": [
+    "engineering"
+   ],
+   "region": "Europe",
+   "score": 81,
+   "matched": [
+    "kubernetes",
+    "platform",
+    "infrastructure",
+    "networking",
+    "ci/cd",
+    "observability",
+    "terraform",
     "ai"
    ]
   },
@@ -528,6 +554,52 @@
    ]
   },
   {
+   "title": "Full Stack Software Engineer",
+   "company": "SkyCell AG",
+   "location": "Remote",
+   "url": "https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530",
+   "source": "RemoteOK",
+   "remote": true,
+   "posted": "2026-12-26T00:00:04+00:00",
+   "desc": "Software is not just vital but a strategic cornerstone of our operations. We're looking for a Full-Stack Software Engineer (Java/TypeScript) to build the software our customers rely on - from pharma cold-chain visibility that helps temperature-sensitive medicines move safely around the world, to ULD tracking for airlines. You'll own features from refinement to production, across backend and frontend, in a regulated environment where quality and reliability matter. ð Location: We are open to candidates based anywhere within Poland, Spain and Romania, with remote full working available within these countries . Founded in Switzerland in 2012, SkyCell is transforming global pharmaceutical supply chains through a combination of advanced temperature-controlled containers, IoT connectivity, and digital solutions. Our integrated product ecosystem helps leading pharmaceutical companies reduce risk, improve operational efficiency, and ensure the safe delivery of life-saving medicines worldwide. Today, SkyCell operates at the intersection of hardware, software, data, and logistics - combining Swiss engineering excellence with a growing digital platform to shape the future of connected phar",
+   "salary": "",
+   "tags": [
+    "full stack",
+    "dev",
+    "design",
+    "react",
+    "front end",
+    "infosec",
+    "docker",
+    "technical",
+    "customer support",
+    "testing",
+    "marketing",
+    "quality assurance",
+    "finance",
+    "java",
+    "postgres",
+    "typescript",
+    "api",
+    "ops",
+    "sys admin",
+    "medical",
+    "engineer",
+    "backend",
+    "digital nomad"
+   ],
+   "region": "Remote (global)",
+   "score": 62,
+   "matched": [
+    "platform",
+    "docker",
+    "java",
+    "postgres",
+    "typescript",
+    "ai"
+   ]
+  },
+  {
    "title": "Software Development Engineer 3, Infrastructure Security (DevSecOps)",
    "company": "Sarvam",
    "location": "Bengaluru",
@@ -724,7 +796,7 @@
    "title": "Sr Data Platform Engineer",
    "company": "dataiku",
    "location": "Remote",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/dataiku/remote-sr-data-platform-engineer-448429",
+   "url": "https://www.arbeitnow.fr/jobs/companies/dataiku/remote-sr-data-platform-engineer-440338",
    "source": "Arbeitnow",
    "remote": true,
    "posted": "2026-12-26T00:55:25+00:00",
@@ -739,27 +811,6 @@
     "platform",
     "infrastructure",
     "ai"
-   ]
-  },
-  {
-   "title": "Senior Staff SRE, Architecture Engineering: Hosted Runners",
-   "company": "GitLab",
-   "location": "UK",
-   "url": "https://jobicy.com/jobs/171645-senior-staff-sre-architecture-engineering-hosted-runners-2",
-   "source": "Jobicy",
-   "remote": true,
-   "posted": "2026-12-25T21:25:18+00:00",
-   "desc": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into…",
-   "salary": "",
-   "tags": [
-    "devops & infrastructure"
-   ],
-   "region": "Remote (global)",
-   "score": 56,
-   "matched": [
-    "platform",
-    "infrastructure",
-    "sre"
    ]
   },
   {
@@ -1087,6 +1138,32 @@
    ]
   },
   {
+   "title": "Machine Learning Engineer I",
+   "company": "Clear Demand",
+   "location": "India",
+   "url": "https://himalayas.app/companies/clear-demand/jobs/machine-learning-engineer-i?utm_source=api",
+   "source": "Himalayas",
+   "remote": true,
+   "posted": "2026-12-27T04:58:12+00:00",
+   "desc": "Role Summary: This role is well-suited to a candidate with a strong foundation in data engineering, large-scale data processing, data quality, pipeline development, and ML data preparation. The candidate will work on building and maintaining reliable data pipelines that power ML models and align with automation workflows, reporting systems, and downstream product intelligence layers. The role requires someone who can bridge data engineering and ML engineering by ensuring that high-quality, well-structured, scalable data flows are available for model training, inference, evaluation, and business reporting. Key Responsibilities: Build, maintain, and optimize data pipelines that support ML/ Model workflows, Decision systems, model inference, and validation processes. Work with large-scale structured and semi-structured datasets across product catalogs, competitor data, customer data, match data, and validation data. Develop robust ETL / ELT workflows using Python, SQL, Spark or equivalent distributed processing frameworks. Support feature generation, data reconciliation, data quality checks, and data observability for ML systems. Collaborate with ML Engineers and Data Scientists to pr",
+   "salary": "",
+   "tags": [
+    "machine-learning-engineer",
+    "data-engineer",
+    "data-ml-engineer",
+    "analytics-engineer",
+    "data-science-engineer"
+   ],
+   "region": "India",
+   "score": 52,
+   "matched": [
+    "python",
+    "distributed",
+    "observability",
+    "ai"
+   ]
+  },
+  {
    "title": "Engineering Manager, SSCS: Supply Chain",
    "company": "GitLab",
    "location": "Bangalore, India; Remote, India; Remote, Israel; Remote, Poland; Remote, United Kingdom",
@@ -1343,8 +1420,8 @@
    "score": 49,
    "matched": [
     "platform",
-    "ai",
-    "rag"
+    "rag",
+    "ai"
    ]
   },
   {
@@ -1438,6 +1515,21 @@
     "sre",
     "ai"
    ]
+  },
+  {
+   "title": "Senior Support Engineer",
+   "company": "GitLab",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8692874002",
+   "source": "Greenhouse · gitlab",
+   "remote": false,
+   "posted": "2026-12-21T12:32:48-05:00",
+   "desc": "",
+   "salary": "",
+   "tags": [],
+   "region": "India",
+   "score": 48,
+   "matched": []
   },
   {
    "title": "Senior Assigned Support Engineer-(Designated / Premier Support)",
@@ -1547,6 +1639,21 @@
     "infrastructure",
     "ai"
    ]
+  },
+  {
+   "title": "Forward Deployed Engineer",
+   "company": "HackerRank Careers",
+   "location": "Hybrid in Bengaluru, India",
+   "url": "https://job-boards.greenhouse.io/hackerrank/jobs/7461142",
+   "source": "Greenhouse · hackerrank",
+   "remote": false,
+   "posted": "2026-10-14T10:44:41-04:00",
+   "desc": "",
+   "salary": "",
+   "tags": [],
+   "region": "India",
+   "score": 45,
+   "matched": []
   },
   {
    "title": "Customer Experience Engineering ",
@@ -1660,23 +1767,44 @@
    ]
   },
   {
-   "title": "Senior Systems & Infrastructure Engineer",
-   "company": "Se3",
-   "location": "Munich",
-   "url": "https://www.arbeitnow.com/jobs/companies/se3/senior-systems-infrastructure-engineer-munich-11756",
+   "title": "Senior/Staff Software Engineer, Data Platform",
+   "company": "Evervault",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/evervault/senior-staff-software-engineer-data-platform-london-13820",
    "source": "Arbeitnow",
    "remote": false,
-   "posted": "2026-12-25T18:40:11+00:00",
-   "desc": "Join SE3 Labs as Senior Systems & Infrastructure Engineer Join our new Software Platform team and make the devices, networks and compute behind SE3's autonomy run reliably, so our engineers can focus on what they do best. About SE3 SE3 Labs builds spatial intelligence and autonomy software for unmanned systems. We combine 3D computer vision, state estimation and AI to help autonomous platforms perceive their surroundings, know where they are and operate when GPS and other sensors become unreliable. Defence is a core application of our work today. We are growing to a team of 100+ people. Join at a stage where you can shape our Software Platform team , help build the team and grow your responsibilities as the company expands. Our founding team's research has received more than 90,000 citations. You will work closely with technical founders and engineers with deep experience in computer vision and autonomous systems, turning that research depth into systems that work in the field. About the Role As Senior Systems & Infrastructure Engineer, you'll be a founding member of our new Software Platform team and own everything infrastructure apart from cybersecurity: software distribution to ",
+   "posted": "2026-12-26T18:40:14+00:00",
+   "desc": "About Evervault Evervault offers modular payments infrastructure for companies building their own payments stack. We keep raw card data off your systems, cut PCI compliance work, improve acceptance, mitigate fraud and chargebacks and decrease your cost of payments, so you keep full control. Trusted by Ramp, Rippling, Modern Treasury and Overwolf; Series B, led by Ribbit Capital. Role Overview You’ll be the first engineer dedicated to our data platform, and you’ll design and build it largely from scratch. You’ll own the platform that collects our event data, models it, and serves it to customers with roughly 15-second freshness, including building our time-series foundations. This is a senior, hands-on role: you’ll set the architecture, write most of the code and set the bar for the data team that grows around you. You’ll work closely with our VP of Engineering, Product and our leadership team. Product decides which data products to build; you own how they’re built and what the data can support. What You’ll Be Doing Designing and building real-time ingestion for three sources: events our platform already emits, new instrumentation in our product, and data our customers send us Rebui",
    "salary": "",
    "tags": [
-    "software"
+    "product & engineering"
    ],
    "region": "Europe",
    "score": 45,
    "matched": [
     "platform",
-    "infrastructure",
+    "infrastructure"
+   ]
+  },
+  {
+   "title": "Cloud Platform Engineer - Betrieb (m/w/d)",
+   "company": "virtual7 GmbH",
+   "location": "Homeoffice",
+   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-platform-engineer-betrieb-bonn-395908",
+   "source": "Arbeitnow",
+   "remote": true,
+   "posted": "2026-12-27T00:51:44+00:00",
+   "desc": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktuell suchen wir für einen unserer Kunden eine:n Cloud Platform Engineer - Betrieb (m/w/d). Projektstandort: Bonn / Remote Zeitraum: asap bis 30. Juni 2027 Arbeitsmix: ca. 90% Remote (nur in Deutschland möglich) Wichtig: Bereitschaft zur SÜ2 nach § 9 SÜG Geheim/Sabotageschutz DEINE MISSION Im Projekt geht es darum, den stabilen Betrieb und die kontinuierliche Weiterentwicklung einer cloudbasierten Entwicklungs- und Containerplattform sicherzustellen sowie Betriebsprozesse zu automatisieren und zu optimieren. Die Aufgaben im Detail: Sicherstellung eines stabilen, sicheren und performanten Betriebs der Cloud-Umgebung inkl. Monitoring, Fehleranalyse und Optimierung Betrieb, Administration und Weiterentwicklung containerbasierter Plattformen sowie Unterstützung bei der Einführung neuer Infrastrukturkomponenten Automatisierung wiederkehrender Betriebsaufgaben mittels Skripten und Unterstützung von DevOps-Prozessen Durchführung von Ko",
+   "salary": "",
+   "tags": [
+    "customer cluster defense & public security",
+    "remote"
+   ],
+   "region": "Remote (global)",
+   "score": 45,
+   "matched": [
+    "platform",
+    "rag",
     "ai"
    ]
   },
@@ -1695,8 +1823,8 @@
    "score": 44,
    "matched": [
     "platform",
-    "ai",
-    "rag"
+    "rag",
+    "ai"
    ]
   },
   {
@@ -1741,8 +1869,8 @@
    "region": "Remote (global)",
    "score": 44,
    "matched": [
-    "java",
     "docker",
+    "java",
     "typescript",
     "llm",
     "api gateway",
@@ -1765,25 +1893,6 @@
    "score": 44,
    "matched": [
     "ai"
-   ]
-  },
-  {
-   "title": "Staff Backend Engineer (Go), Async",
-   "company": "GitLab",
-   "location": "UK",
-   "url": "https://jobicy.com/jobs/171647-staff-backend-engineer-go-async",
-   "source": "Jobicy",
-   "remote": true,
-   "posted": "2026-12-25T21:25:33+00:00",
-   "desc": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into…",
-   "salary": "",
-   "tags": [
-    "software engineering"
-   ],
-   "region": "Remote (global)",
-   "score": 44,
-   "matched": [
-    "platform"
    ]
   },
   {
@@ -1956,49 +2065,6 @@
    "matched": [
     "platform",
     "ai"
-   ]
-  },
-  {
-   "title": "Software Engineer",
-   "company": "ABC Industries",
-   "location": "London",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/abc-industries/software-engineer-london-29130",
-   "source": "Arbeitnow",
-   "remote": false,
-   "posted": "2026-12-26T03:09:29+00:00",
-   "desc": "We’re a company with the culture and spirit of a fast-moving, disruptive tech company. We’re very much like other tech companies, but better: fairer, easier to use and designed to demystify tech for everyone. We employ more than 2000 people across the UK. Our technologists are at the very heart of our company and enjoy working in a fast-paced environment that is all about building things, creating new stuff, and disruptive technology that keeps us on the cutting edge of fintech. We empower you to make decisions regardless of what your primary responsibilities may be, innovation and collaboration will be at the core of everything you do. Help is never far away in our open culture, you will find support in your team and from across the business, we are in this together! We don't ask that you have experience in all of this, but if you do, that's great! Java, which makes up the majority of our backend codebase AWS & GCP - we're cloud-native Microservice based architecture Kubernetes (EKS) TeamCity for CI / CD (lots of team are releasing code 15-20 times per day!) Terraform and Grafana Benefits: • 25 days holiday • An extra day’s holiday for your birthday • Annual leave is increased wit",
-   "salary": "",
-   "tags": [
-    "engineering"
-   ],
-   "region": "Europe",
-   "score": 41,
-   "matched": [
-    "kubernetes",
-    "java",
-    "terraform",
-    "grafana",
-    "ai"
-   ]
-  },
-  {
-   "title": "Contract Senior Software Engineer, Firefox",
-   "company": "Mozilla",
-   "location": "France",
-   "url": "https://jobicy.com/jobs/171749-contract-senior-software-engineer-firefox-2",
-   "source": "Jobicy",
-   "remote": true,
-   "posted": "2026-12-26T05:21:15+00:00",
-   "desc": "The role You will help the Firefox DOM Core team improve the health of the Session History area. You will write tests to improve the coverage; you will fix tests and/or problems to improve the Gecko correctness. Responsibilities Write Web-Platform tests to improve the coverage, and Gecko mochitests as needed Fix the problems and pass…",
-   "salary": "",
-   "tags": [
-    "software engineering"
-   ],
-   "region": "Remote (global)",
-   "score": 41,
-   "matched": [
-    "platform",
-    "rag"
    ]
   },
   {
@@ -2201,6 +2267,28 @@
    ]
   },
   {
+   "title": "Software Engineer, ML Ops",
+   "company": "Cohere",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/cohere/software-engineer-ml-ops-london-27369",
+   "source": "Arbeitnow",
+   "remote": false,
+   "posted": "2026-12-27T03:40:13+00:00",
+   "desc": "Who are we? Cohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems. We’re training and deploying frontier models for enterprises who are building AI systems. We believe that our work is instrumental to the widespread adoption of AI and we are looking for folks that want to be part of that. We obsess over what we build. Each one of us is responsible for contributing to increasing the capabilities of our models and the value they drive for our customers. Cohere is a team of researchers, engineers, designers, and more, who are all passionate about their craft. We are a global technology company headquartered in Toronto with key offices in London, New York City, San Francisco, Montreal, Paris, Berlin and Seoul. Join us! Why this team? Internal Infrastructure builds the infrastructure and tools used to train, evaluate, and serve Cohere's foundation models. You will work with AI researchers and ML engineers on stability, scalability, and observability. The work accelerates the models behind Cohere's platform, North. You will own the developer platform researcher",
+   "salary": "",
+   "tags": [
+    "engineering & infra"
+   ],
+   "region": "Europe",
+   "score": 39,
+   "matched": [
+    "platform",
+    "infrastructure",
+    "observability",
+    "ai"
+   ]
+  },
+  {
    "title": "Lead Software Engineer - Full Stack",
    "company": "Freshworks",
    "location": "Chennai, in",
@@ -2312,30 +2400,8 @@
    "matched": [
     "platform",
     "distributed",
-    "ai",
-    "rag"
-   ]
-  },
-  {
-   "title": "Senior Software Engineer (GOlang, Engine)",
-   "company": "workato",
-   "location": "Berlin; Frankfurt; Munich",
-   "url": "https://www.arbeitnow.com/jobs/companies/workato/senior-software-engineer-golang-engine-berlin-frankfurt-munich-319492",
-   "source": "Arbeitnow",
-   "remote": false,
-   "posted": "2026-12-25T18:55:28+00:00",
-   "desc": "About Workato Workato is the leading Control and Execution Platform for Enterprise AI – the neutral platform enterprises trust to put AI to work across their business. Workato unifies data, applications, and processes into a single platform so AI can reliably orchestrate business processes in production at enterprise scale. Built on more than a decade of running mission-critical processes for over half the Fortune 500 – including Nasdaq, Cisco, Vodafone, Atlassian, and Lucid Motors – Workato turns over 17,000 enterprise systems AI needs to act on into one governed execution layer. For more information, visit workato.com Why join us? At Workato, we’re building what's next in enterprise technology, and we want builders who are ready to shape that journey with us. Great work happens when people are trusted to take ownership, encouraged to challenge the status quo, and empowered to make a real impact. Our culture runs on collaboration, curiosity, and a shared drive to raise the bar for both ourselves and our customers. We're equally committed to creating an environment where our people can grow and thrive. From opportunities for professional development to flexible working arrangements",
-   "salary": "",
-   "tags": [
-    "product & engineering"
-   ],
-   "region": "Europe",
-   "score": 38,
-   "matched": [
-    "platform",
-    "golang",
-    "ai",
-    "rag"
+    "rag",
+    "ai"
    ]
   },
   {
@@ -2408,24 +2474,24 @@
    ]
   },
   {
-   "title": "Engineering Manager - Compute and Data Platform",
-   "company": "Wayve",
-   "location": "London, United Kingdom",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/wayve/engineering-manager-compute-and-data-platform-london-223951",
+   "title": "Member of Technical Staff, Platform",
+   "company": "True Talent Solutions Partners",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/true-talent-solutions-partners/member-of-technical-staff-platform-london-139124",
    "source": "Arbeitnow",
    "remote": false,
-   "posted": "2026-12-25T21:40:11+00:00",
-   "desc": "Before the detail, here's the challenge you'd help us solve. We build the embodied intelligence that moves real vehicles safely, and the ecosystem a billion machines will run on in the future. Very few people in AI can say this. Every role here, whatever the team, plugs into that. Here’s what this particular role covers. 🛠️ About our Engineering Teams Behind Wayve’s embodied AI is the compute and data infrastructure that enables our ML engineers and researchers to train and run increasingly capable models. Our Compute Foundations team builds and operates the large-scale cloud infrastructure that makes this possible, spanning GPU compute, storage, workload scheduling and the platforms that support training and inference. You’ll lead this London-based team through its next phase of growth, helping build and maintain a reliable, high-performance, multi-cloud and multi-region platform. The challenges go beyond provisioning resources: they include scheduling workloads across different GPU architectures, keeping valuable compute available, and moving data efficiently while managing costs. You’ll lead a team working with state-of-the-art tooling to tackle infrastructure challenges found o",
+   "posted": "2026-12-27T03:40:14+00:00",
+   "desc": "About the Role Join a growing engineering team building an AI-powered research platform that helps organizations understand customers and make better decisions. This role combines product-focused work with platform engineering and end-to-end ownership of complex technical challenges. What You'll Do Build analysis and insights capabilities, including chat functionality within the platform. Develop incentives, recruitment features, and tools for self-serve workflows, lists, and panels. Contribute to the product experience, overall platform design, and design systems. Collaborate with product and design partners on product-heavy initiatives. Build and improve platform capabilities, including distributed systems and APIs. What We're Looking For At least 2 years of full-time software engineering experience, with 2 to 8 years in full-stack or platform engineering. Strong TypeScript proficiency and experience working with distributed systems. Experience building platform systems or product features from 0 to 1. A track record of engineering progression at a fast-growing, early-stage company and experience on a strong, collaborative engineering team. Founder-like ownership and comfort work",
    "salary": "",
    "tags": [
-    "ai platform"
+    "client roles"
    ],
    "region": "Europe",
    "score": 37,
    "matched": [
     "platform",
-    "infrastructure",
-    "rag",
+    "distributed",
+    "typescript",
     "ai"
    ]
   },
@@ -2463,33 +2529,14 @@
    "matched": []
   },
   {
-   "title": "DevOps Engineer W/M (remote) 🇪🇺",
-   "company": "Pennylane SAS",
+   "title": "Software Engineer, Operations Research",
+   "company": "Circuithub",
    "location": "Remote",
-   "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/devops-engineer-w-m-remote-134332",
+   "url": "https://www.arbeitnow.com/jobs/companies/circuithub/remote-software-engineer-operations-research-212898",
    "source": "Arbeitnow",
    "remote": true,
-   "posted": "2026-12-25T21:40:12+00:00",
-   "desc": "Are you looking to have an impact on the daily life of millions of entrepreneurs in France (and tomorrow in Europe)? Are you looking for a work environment that values trust, proactivity, and autonomy? Are our Engineering principles aligned with your vision? Then Pennylane is the right place for you ! Our vision We aim to become the most beloved financial Operating System of French SMEs and Accounting Firms (and soon, European ones). We help entrepreneurs rid themselves of time-consuming tasks related to accounting and finance while providing them with access to key financial information to assist in making the best decisions for their business. About us Pennylane is one of the fastest growing Fintechs in France (and soon to be in Europe!) In 5 years of existence, we’ve managed to : 💻 Make ourselves known as a groundbreaking accounting and financial software for small businesses and their accountants 💰 Raise a total of €400 millions, including from Sequoia, the famous fund from the Silicon Valley who invested early in companies like Google, Facebook, Airbnb, Stripe, Paypal and much more... 👨‍👩‍👧‍👦 Grow from 7 cofounders to 1000 happy Pennylaners : we’re now recognized as one of the",
-   "salary": "",
-   "tags": [
-    "tech"
-   ],
-   "region": "Remote (global)",
-   "score": 36,
-   "matched": [
-    "ai"
-   ]
-  },
-  {
-   "title": "Principal Software Engineer",
-   "company": "BJAK",
-   "location": "Australia",
-   "url": "https://jobicy.com/jobs/171668-principal-software-engineer-4",
-   "source": "Jobicy",
-   "remote": true,
-   "posted": "2026-12-25T23:21:48+00:00",
-   "desc": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform…",
+   "posted": "2026-12-26T21:40:12+00:00",
+   "desc": "About CircuitHub CircuitHub is reshaping electronics manufacturing with The Grid, a factory-scale robotics platform that makes small-batch, high-mix electronics assembly radically more efficient. Think semiconductor-fab precision applied to the chaotic world of prototyping and low-volume production: a 10x throughput improvement in one of the world's most foundational industries. We've raised $45M from top-tier investors including Plural, Y Combinator and Google Ventures, and we're already profitable. Our customers include a major EV maker, a top AI lab and many of the worlds largest companies. The Grid isn't a prototype. It's live, scaling fast and delivering real revenue, and we're building the team that will scale it further. What you'll do CircuitHub builds circuit boards on demand, every order different. Each day thousands of decisions are made: which orders run on which machines, which parts to buy and when, what to promise a customer and what to charge. You'll build the models behind those decisions. Plan the factory. Schedule orders, panels and machines across our factories for throughput and on-time delivery, and know days ahead when we will run out of work or capacity. Mod",
    "salary": "",
    "tags": [
     "software engineering"
@@ -2497,7 +2544,31 @@
    "region": "Remote (global)",
    "score": 36,
    "matched": [
-    "platform"
+    "platform",
+    "ai"
+   ]
+  },
+  {
+   "title": "Senior Cloud Software Engineer (m/w/d)",
+   "company": "virtual7 GmbH",
+   "location": "Homeoffice",
+   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-cloud-software-engineer-bonn-115614",
+   "source": "Arbeitnow",
+   "remote": true,
+   "posted": "2026-12-27T00:51:44+00:00",
+   "desc": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktuell suchen wir für einen unserer Kunden einen Senior Cloud Software Engineer (m/w/d). Projektstandort: Bonn/Nürnberg Zeitraum: 8.Februar 2027 bis 30.Juni 2027 Arbeitsmix: 82 Tage Remote/ 8 Tage vor Ort Wichtig: Remote-Arbeit nur in Deutschland möglich Wichtig: Projektsprache in deutsch Wichtig: Bereitschaft zur SÜ2 nach § 9 SÜG Geheim/Sabotageschutz DEINE MISSION Bei unserem Kunden werden Anwendungen und Applikationen im Cloud Umfeld bearbeitet. Dazu gehört das Testing, Dokumentation und Erstellen von Schulungsmaterial. Die Aufgaben im Detail: Applikationen auf die ODC Cloud überführen und bereitstellen bzw. ausrollen Erstellung von Test-Cases zum Überprüfen des automatischen Deployments und Validierung bestimmter Software-Features Integration von Testcases in CI/CD-Pipelines in deklarativen Deployments mit Git und Helm Charts Erprobung und Verbesserung von Open und Closed Source Software Durchführen von Code Audits und ggf. B",
+   "salary": "",
+   "tags": [
+    "customer cluster defense & public security",
+    "remote"
+   ],
+   "region": "Remote (global)",
+   "score": 36,
+   "matched": [
+    "ci/cd",
+    "helm",
+    "rag",
+    "ai"
    ]
   },
   {
@@ -2538,21 +2609,6 @@
    "source": "Greenhouse · gitlab",
    "remote": true,
    "posted": "2026-12-22T11:46:58-05:00",
-   "desc": "",
-   "salary": "",
-   "tags": [],
-   "region": "Remote (global)",
-   "score": 35,
-   "matched": []
-  },
-  {
-   "title": "Senior Backend Engineer",
-   "company": "GitLab",
-   "location": "Remote, Poland",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8979358002",
-   "source": "Greenhouse · gitlab",
-   "remote": true,
-   "posted": "2026-12-22T11:46:59-05:00",
    "desc": "",
    "salary": "",
    "tags": [],
@@ -2611,26 +2667,19 @@
    ]
   },
   {
-   "title": "Senior full stack engineer",
-   "company": "Nabla",
-   "location": "Paris office",
-   "url": "https://www.arbeitnow.fr/jobs/companies/nabla/senior-full-stack-engineer-paris-387739",
-   "source": "Arbeitnow",
-   "remote": false,
-   "posted": "2026-12-25T12:40:27+00:00",
-   "desc": "The best of AI at the service of healthcare Nabla’s phenomenal traction is the result of 3 years of diligent product development. Led by former Meta AI Research engineers, our team has consistently anticipated how AI can revolutionize healthcare delivery. Our Machine Learning team continually leverages the latest advancements to unlock AI’s full potential in healthcare. Yann LeCun, Meta’s ex-Chief AI Scientist and Turing award winner, is an advisor to Nabla. He’s now focused on AMI Labs, with whom we have a close partnership. Engineering at Nabla Engineering at Nabla is lean, fast-moving, and deeply technical. Our teams span machine learning, native desktop applications, and platform infrastructure to deliver AI into clinical settings reliably and at scale. Your team At Nabla, product development is led jointly by Engineering and Product and organized into cross-functional squads, each focused on a specific product area. Squads bring together product managers, designers, engineers of different profiles, and domain experts, and operate with a high level of ownership. As a Full-stack Engineer, you'll join one of these squads and contribute end to end to a specific part of the product",
+   "title": "Staff Backend Engineer (Go), Async",
+   "company": "GitLab",
+   "location": "Remote, United Kingdom",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8978037002",
+   "source": "Greenhouse · gitlab",
+   "remote": true,
+   "posted": "2026-12-23T11:00:49-05:00",
+   "desc": "",
    "salary": "",
-   "tags": [
-    "engineering"
-   ],
-   "region": "Europe",
+   "tags": [],
+   "region": "Remote (global)",
    "score": 35,
-   "matched": [
-    "platform",
-    "infrastructure",
-    "rag",
-    "ai"
-   ]
+   "matched": []
   },
   {
    "title": "AI Process Forward Deployed Engineer",
@@ -2756,47 +2805,6 @@
     "platform",
     "control plane",
     "ai"
-   ]
-  },
-  {
-   "title": "Senior Fullstack Engineer, Scale",
-   "company": "Airwallex",
-   "location": "UK - London",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/airwallex/senior-fullstack-engineer-scale-london-125077",
-   "source": "Arbeitnow",
-   "remote": false,
-   "posted": "2026-12-26T00:40:15+00:00",
-   "desc": "About Airwallex Airwallex is the AI-native financial operating system for a real-time, intelligent economy. More than 675,000 businesses, including McLaren Racing, Qantas, SHEIN, and TikTok, use us, directly or through our platform partners, to run their financial operations or build and monetize financial products of their own. We started in Melbourne in 2015 to build the infrastructure global commerce runs on. We're the regulated backbone behind global payments: not by accident, but by design. A decade plus, 85+ licenses, and a financial infrastructure spanning North America, Europe, the Middle East, and Asia-Pacific. We're co-headquartered in San Francisco and Singapore, with more than 2,700 people across 27 offices. We hire builders with founder-level energy, people who move fast with good judgment, dig in with real curiosity, and make calls from first principles rather than waiting to be told what to do. Read our operating principles to see it in full. How you'll make impact Own the frontend work for the Scale team, taking responsibility for the design, implementation, and ongoing quality of user-facing experiences across our platform products. You'll work independently on amb",
-   "salary": "",
-   "tags": [
-    "engineering"
-   ],
-   "region": "Europe",
-   "score": 34,
-   "matched": [
-    "platform",
-    "infrastructure",
-    "ai"
-   ]
-  },
-  {
-   "title": "Senior Solutions Engineer, Enterprise",
-   "company": "Tailscale",
-   "location": "UK",
-   "url": "https://jobicy.com/jobs/171704-senior-solutions-engineer-enterprise",
-   "source": "Jobicy",
-   "remote": true,
-   "posted": "2026-12-26T02:21:50+00:00",
-   "desc": "Thank you for considering Tailscale. If this job description resonates with you, please apply. Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. We encourage you to help us break that statistic! About Tailscale Tailscale is making safe…",
-   "salary": "",
-   "tags": [
-    "sales"
-   ],
-   "region": "Remote (global)",
-   "score": 34,
-   "matched": [
-    "ai",
-    "rag"
    ]
   },
   {
@@ -2926,41 +2934,39 @@
    ]
   },
   {
-   "title": "Principal Java Engineer - Distributed Systems, Serverless - Elasticsearch",
-   "company": "Elastic",
-   "location": "",
-   "url": "https://www.arbeitnow.ch/jobs/companies/elastic/principal-java-engineer-distributed-systems-serverless-elasticsearch-147626",
+   "title": "Embedded Software Engineer",
+   "company": "Hypersonica",
+   "location": "Munich",
+   "url": "https://www.arbeitnow.com/jobs/companies/hypersonica/embedded-software-engineer-munich-182695",
    "source": "Arbeitnow",
    "remote": false,
-   "posted": "2026-12-24T12:55:21+00:00",
-   "desc": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data — securing and protecting private information more effectively — Elastic’s complete, cloud-based solutions for search, security, and observability help organizations deliver on the promise of AI. What Is The Role: We are on the lookout for a Principal Software Engineer to join our Elasticsearch - Distributed Systems team and focus on how Elasticsearch provides scale, performance, and resilience, especially in the context of our Serverless offering. You will be tackling deep distributed systems challenges in how nodes in an Elasticsearch cluster communicate, and how data are indexed, allocated, and managed across nodes.&nbsp; What You Will Be Doing: Leveraging your deep distributed systems expertise to design, build, and operate core pieces of our next-ge",
+   "posted": "2026-12-27T03:27:34+00:00",
+   "desc": "What you'll do Design, develop, and maintain embedded software that runs close to hardware on flight and ground systems. Implement real time software on Embedded Linux, RTOS, or bare metal platforms, with a focus on determinism, reliability, and performance. Develop and maintain low level drivers, interfaces, and middleware for sensors, actuators, and avionics hardware. Write high quality C and/or C++ code that meets the demands of safety critical, high performance systems. Work closely with electronics, avionics, and systems engineers to co-design hardware and software interfaces. Support integration, debugging, and testing on real hardware, including bring up, fault isolation, and performance tuning. Where useful, leverage model based design and code generation (e.g. MATLAB/Simulink) to accelerate development and reduce error. Contribute to FPGA adjacent development or VHDL based workflows where they interface with embedded software. Who you are An embedded software engineer with 3+ years’ experience working close to hardware in aerospace, defence, or similarly demanding systems. Comfortable developing on Embedded Linux, RTOS, or bare-metal platforms, with a strong intuition for ",
    "salary": "",
    "tags": [
-    "platform - elasticsearch"
+    "software"
    ],
-   "region": "Other",
+   "region": "Europe",
    "score": 33,
    "matched": [
     "platform",
-    "distributed",
-    "java",
-    "observability",
-    "ai",
-    "rag"
+    "linux",
+    "rag",
+    "ai"
    ]
   },
   {
-   "title": "Embedded Automotive Platforms, Staff Software Engineer",
-   "company": "Wayve",
-   "location": "London, United Kingdom",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/wayve/embedded-automotive-platforms-staff-software-engineer-london-91086",
+   "title": "Senior Backend Software Engineer (UK)",
+   "company": "Pigment",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/pigment/senior-backend-software-engineer-uk-london-39621",
    "source": "Arbeitnow",
    "remote": false,
-   "posted": "2026-12-25T21:40:11+00:00",
-   "desc": "Before the detail, here's the challenge you'd help us solve. We build the embodied intelligence that moves real vehicles safely, and the ecosystem a billion machines will run on in the future. Very few people in AI can say this. Every role here, whatever the team, plugs into that. Here’s what this particular role covers. 🛠️ About our Engineering Teams The Embedded Automotive Platforms (EAP) group builds the software that connects Wayve’s AI Driver to the vehicle and its onboard systems. We develop the platform adaptation and integration layers that let our AI capabilities run reliably across different vehicles, hardware platforms and programmes. You’ll join a team working across Wayve’s internal fleets and customer programmes. Our work spans embedded software that resides between vehicle platforms, HMI and AI Driver, and the software interfaces that connect these capabilities to the AI Driver. We work closely with teams across autonomy, hardware, product and vehicle engineering to turn system requirements into robust, testable software. As a Staff Software engineer, you’ll own significant technical work from design through integration and validation. You’ll help shape how EAP softw",
+   "posted": "2026-12-27T03:27:34+00:00",
+   "desc": "Join Pigment: The AI Platform Redefining Business Planning Pigment is the AI powered business planning and performance management platform built for agility and scale. We connect people, data, and processes in one intuitive, feature-rich solution, empowering every team—from Finance to HR—to build, adapt, and align strategic plans in real time. Founded in 2019, Pigment is one of the fastest growing SaaS companies globally. Industry leaders like Unilever, Snowflake, Siemens, and DPD use Pigment daily to make more informed decisions and confidently navigate any scenario. With a team of 500+ across Paris, London, New York, San Francisco, and Toronto, we've raised nearly $400M from top-tier investors and were named a Visionary in the 2024 Gartner® Magic Quadrant™ for Financial Planning Software. At Pigment, we take smart risks, celebrate bold ideas, and challenge the status quo all while working as one team. If you're driven by innovation and ready to make an impact at scale, we’d love to hear from you. Our Engineering team Our Engineering team is responsible for developing our SaaS platform and building a comprehensive and user-friendly product. Pigment engineers participate in the ent",
    "salary": "",
    "tags": [
-    "av engineering"
+    "engineering"
    ],
    "region": "Europe",
    "score": 33,
@@ -2970,27 +2976,22 @@
    ]
   },
   {
-   "title": "Senior Full Stack Developer",
-   "company": "Rounds",
-   "location": "Armenia",
-   "url": "https://himalayas.app/companies/rounds/jobs/senior-full-stack-developer?utm_source=api",
-   "source": "Himalayas",
-   "remote": true,
-   "posted": "2026-12-26T03:47:38+00:00",
-   "desc": "Description Full Stack (Backend focused) Engineer [Freelance, Full-time, Remote] SNEAK PEEK ⇨ Location: Remote, GMT+0/GMT+4 ⇨ Interview process: HR interview + take-home challenge ⇨ Technical Interview ⇨ Final Interview WHO ARE WE? At Rounds , we believe in harnessing the power of cutting-edge technology to drive business success. Our transformative, AI technology identifies and optimizes mobile assets, while our team of experts, with their unparalleled human capital and business acumen, provides the strategic direction and support to turn mobile assets into profitable businesses. Together, we are revolutionizing the mobile industry. You can find out more info about us here: . THE ROLE This is a backend-focused Full-Stack Engineering role to architect complex core platform systems and expand internal tools. It involves shipping production-grade server-side features in Go while contributing to the React frontend to deliver complete end-to-end features. You will design and deploy production AI/LLM functionality directly into our product ecosystem while leveraging AI tools day-to-day to accelerate development Responsibilities Architect, build, and maintain scalable backend services an",
+   "title": "Senior Control Systems Engineer – Vehicle Dynamics & Abstraction (m/f/d)",
+   "company": "Quantum-Systems GmbH",
+   "location": "Gilching, Bayern, Germany",
+   "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/senior-control-systems-engineer-vehicle-dynamics-abstraction-gilching-236324",
+   "source": "Arbeitnow",
+   "remote": false,
+   "posted": "2026-12-27T06:31:36+00:00",
+   "desc": "We are seeking a Senior Control Systems Engineer to lead the design and execution of robust control layers across a highly diverse fleet of autonomous vehicles. In this role, you will act as the critical boundary layer to the upper autonomy stack. As the industry transitions toward End-to-End driving models, your primary mandate is to ensure that high-level motion commands are executed sensibly and strictly safeguarded at the physical limits of the vehicle. Your designs will address complex, real-world scenarios rather than idealized environments. You will build control architectures that remain robust under severe, highly non-linear real-world conditions. This includes handling sudden tire slip, navigating challenging terrain such as mud, gravel, potholes, and dense vegetation, maintaining stability on steep inclines and side slopes, and delivering predictable tracking despite asymmetric system degradation, such as a damaged mechanics. What is your Day to Day Mission: Control Architecture Abstraction: Maintain a standardized, platform-agnostic motion command interface that cleanly abstracts underlying mechanical complexity from the planning layers. Multivariable Control & Allocati",
    "salary": "",
    "tags": [
-    "full-stack-developer",
-    "backend-engineer",
-    "software-engineer",
-    "web-developer"
+    "software"
    ],
-   "region": "Remote (global)",
+   "region": "Europe",
    "score": 33,
    "matched": [
     "platform",
-    "llm",
-    "rag",
     "ai"
    ]
   },
@@ -3050,42 +3051,22 @@
    "matched": []
   },
   {
-   "title": "Senior Software Engineer - Product Engineering",
-   "company": "Intonate",
-   "location": "Zurich HQ",
-   "url": "https://www.arbeitnow.ch/jobs/companies/intonate/senior-software-engineer-product-engineering-zurich-405040",
+   "title": "Staff Software Engineer",
+   "company": "Axon",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/axon/staff-software-engineer-london-446092",
    "source": "Arbeitnow",
    "remote": false,
-   "posted": "2026-12-24T12:40:18+00:00",
-   "desc": "About Us intonate is redefining how administrative work in healthcare gets done. Not built for clinicians, built with them. Our AI-native platform lets medical professionals move faster, complete administrative tasks more efficiently, and operate with greater precision. We cut through complexity and focus on building end-to-end integrated workflows that operate in sync with the existing healthcare software and hardware landscape. 1000+ organisations and doctors trust us in their day-by-day clinical work life. We've scaled to 3.5M+ patient session per year with a team operating from Switzerland, and continue to expand across Europe. If you're driven by impact, pace, and raising the bar, we'd love to speak with you. The Role We are looking for a strong Software Engineer to join our team and help build the technical foundations of intonate. As an early member of our engineering team, you will have significant technical ownership and autonomy. This is an opportunity to shape our product, architecture, and engineering practices from an early stage. We are looking for engineers who thrive on end-to-end execution, from concept to deployment, in a fast-paced environment. You'll work closel",
+   "posted": "2026-12-26T18:55:24+00:00",
+   "desc": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues with our ecosystem of devices and cloud software. Like our products, we work better together. We connect with candor and care, seeking out diverse perspectives from our customers, communities and each other. Life at Axon is fast-paced, challenging and meaningful. Here, you’ll take ownership and drive real change. Constantly grow as you work hard for a mission that matters at a company where you matter. Your Impact You are a Staff Software Engineer with experience building large-scale software applications and distributed systems. In this role, you will help shape the technical direction for DEMS, a mission-critical product area where reliability, security, and usability matter deeply. You will collaborate with other senior and staff engineers, engineering managers, product managers, and designers to solve complex customer problems and build durable systems that scale. Your strong system design skills allow you to take a holistic view of architecture, reliability, and developer productivity. You raise the bar not just through you",
    "salary": "",
    "tags": [
-    "engineering"
+    "2012 sensors - dems"
    ],
    "region": "Europe",
    "score": 31,
    "matched": [
-    "platform",
-    "ai"
-   ]
-  },
-  {
-   "title": "Senior Software Engineer - Platform",
-   "company": "Intonate",
-   "location": "Zurich HQ",
-   "url": "https://www.arbeitnow.ch/jobs/companies/intonate/senior-software-engineer-platform-zurich-14619",
-   "source": "Arbeitnow",
-   "remote": false,
-   "posted": "2026-12-24T12:40:18+00:00",
-   "desc": "About Us intonate is redefining how administrative work in healthcare gets done. Not built for clinicians, built with them. Our AI-native platform lets medical professionals move faster, complete administrative tasks more efficiently, and operate with greater precision. We cut through complexity and focus on building end-to-end integrated workflows that operate in sync with the existing healthcare software and hardware landscape. 1000+ organisations and doctors trust us in their day-by-day clinical work life. We've scaled to 3.5M+ patient session per year with a team operating from Switzerland, and continue to expand across Europe. If you're driven by impact, pace, and raising the bar, we'd love to speak with you. The Role We are looking for a strong Software Engineer to join our team and help build the technical foundations of intonate. As an early member of our engineering team, you will have significant technical ownership and autonomy. This is an opportunity to shape our product, architecture, and engineering practices from an early stage. We are looking for engineers who thrive on end-to-end execution, from concept to deployment, in a fast-paced environment. You'll work closel",
-   "salary": "",
-   "tags": [
-    "engineering"
-   ],
-   "region": "Europe",
-   "score": 31,
-   "matched": [
-    "platform",
+    "distributed",
     "ai"
    ]
   },
@@ -3131,21 +3112,6 @@
    "source": "Greenhouse · grafanalabs",
    "remote": true,
    "posted": "2026-12-15T05:16:39-05:00",
-   "desc": "",
-   "salary": "",
-   "tags": [],
-   "region": "Remote (global)",
-   "score": 30,
-   "matched": []
-  },
-  {
-   "title": "Staff Software Engineer, DevEx",
-   "company": "Samsara",
-   "location": "Remote - US",
-   "url": "https://www.samsara.com/company/careers/roles/7752678?gh_jid=7752678",
-   "source": "Greenhouse · samsara",
-   "remote": true,
-   "posted": "2026-12-16T12:21:40-05:00",
    "desc": "",
    "salary": "",
    "tags": [],
@@ -3213,8 +3179,8 @@
    "score": 30,
    "matched": [
     "platform",
-    "ai",
-    "rag"
+    "rag",
+    "ai"
    ]
   },
   {
@@ -3278,13 +3244,13 @@
    "matched": []
   },
   {
-   "title": "Backend Engineer (Go), Primitives: Workflow Engine",
+   "title": "Intermediate Backend Engineer",
    "company": "GitLab",
    "location": "Remote, United Kingdom",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8962191002",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8955470002",
    "source": "Greenhouse · gitlab",
    "remote": true,
-   "posted": "2026-12-22T11:46:55-05:00",
+   "posted": "2026-12-22T11:46:53-05:00",
    "desc": "",
    "salary": "",
    "tags": [],
@@ -3293,13 +3259,13 @@
    "matched": []
   },
   {
-   "title": "Intermediate Backend Engineer",
+   "title": "Backend Engineer (Go), Primitives: Workflow Engine",
    "company": "GitLab",
-   "location": "Remote, Israel",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8973111002",
+   "location": "Remote, United Kingdom",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8962191002",
    "source": "Greenhouse · gitlab",
    "remote": true,
-   "posted": "2026-12-22T11:46:57-05:00",
+   "posted": "2026-12-22T11:46:55-05:00",
    "desc": "",
    "salary": "",
    "tags": [],
@@ -3321,6 +3287,49 @@
    "region": "Remote (global)",
    "score": 30,
    "matched": []
+  },
+  {
+   "title": "Senior Software Engineer",
+   "company": "Axon",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/axon/senior-software-engineer-london-489213",
+   "source": "Arbeitnow",
+   "remote": false,
+   "posted": "2026-12-26T18:55:24+00:00",
+   "desc": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues with our ecosystem of devices and cloud software. Like our products, we work better together. We connect with candor and care, seeking out diverse perspectives from our customers, communities and each other. Life at Axon is fast-paced, challenging and meaningful. Here, you’ll take ownership and drive real change. Constantly grow as you work hard for a mission that matters at a company where you matter. Your Impact As a senior engineer on the team, you will be intimately involved in architecture decisions that shape this product. You live and breathe cloud services that require high availability and fast, consistent performance. You operate in an AI-first engineering environment, where you leverage advanced AI systems to inform design decisions, accelerate development, and improve system reliability. You are expected to drive adoption of AI-enabled engineering practices across teams, ensuring scalable and efficient development workflows. You will work closely with product managers and designers to ensure we are building the right",
+   "salary": "",
+   "tags": [
+    "axon evg_r&d"
+   ],
+   "region": "Europe",
+   "score": 30,
+   "matched": [
+    "high availab",
+    "rag",
+    "ai"
+   ]
+  },
+  {
+   "title": "Senior Business Value Engineer | Germany | Remote",
+   "company": "Grafana Labs",
+   "location": "Germany",
+   "url": "https://jobicy.com/jobs/172054-senior-business-value-engineer-germany-remote-2",
+   "source": "Jobicy",
+   "remote": true,
+   "posted": "2026-12-27T02:41:20+00:00",
+   "desc": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any stack, Grafana Cloud brings AI to observability and observability to AI, giving…",
+   "salary": "",
+   "tags": [
+    "business development"
+   ],
+   "region": "Europe",
+   "score": 30,
+   "matched": [
+    "platform",
+    "grafana",
+    "observability",
+    "ai"
+   ]
   },
   {
    "title": "Forward Deployed Engineer - Tokyo",
@@ -3444,8 +3453,8 @@
    "score": 29,
    "matched": [
     "platform",
-    "ai",
-    "rag"
+    "rag",
+    "ai"
    ]
   },
   {
@@ -3480,8 +3489,8 @@
    "region": "Remote (global)",
    "score": 29,
    "matched": [
-    "ai",
-    "rag"
+    "rag",
+    "ai"
    ]
   },
   {
@@ -3607,8 +3616,8 @@
    "score": 29,
    "matched": [
     "platform",
-    "ai",
-    "rag"
+    "rag",
+    "ai"
    ]
   },
   {
@@ -3632,17 +3641,17 @@
    ]
   },
   {
-   "title": "Specialist Solutions Architect, Fraud & Risk",
-   "company": "stripe",
+   "title": "Trading Analytics Developer, Quantitative Trading",
+   "company": "Crypto.com",
    "location": "London",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/stripe/specialist-solutions-architect-fraud-risk-london-454347",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/cryptocom/trading-analytics-developer-quantitative-trading-london-392843",
    "source": "Arbeitnow",
    "remote": false,
-   "posted": "2026-12-26T03:55:24+00:00",
-   "desc": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career. About the team Specialist Solutions Architects (SSA) are domain experts aligned to specific Stripe solutions and customer buying centers. We have in-depth knowledge of specific solution offerings and a deep understanding of customer challenges. We align with specialist product sellers on deals, advise the broader pre-sales team on complex opportunities, support pipeline development and revenue attainment, serve as an advisor on go-to-market sales plays, and provide critical insights to our product and engineering teams. Stripe Radar is Stripe's fully integrated fraud and risk management platform. The Radar team's mission is to evolve from a best-in-class payment fraud",
+   "posted": "2026-12-27T03:27:35+00:00",
+   "desc": "The Quant Trading team is responsible for trading and managing risks associated with different crypto products, including spots and derivatives. The team develops and implements trading strategies in fast-paced and complex trading environments. We are seeking an experienced Trading Analytics Developer to join our Quant Trading team and play a pivotal role in advancing our data and AI infrastructure. This role combines traditional quantitative development with cutting-edge AI platform engineering, focusing on building robust, scalable systems that serve both data analytics and artificial intelligence workloads. The ideal candidate will bridge the gap between high-performance trading systems and modern AI capabilities, ensuring reliability, performance, and actionable insights across both domains. Job Responsibilities Data Platform & Analytics Design, build, and operate high throughput batch and streaming data pipelines using Kafka, Flink, and ETL technologies Design and build unified analytics engine designed for processing large-scale data using Apache Spark and related tools Develop and optimize analytical data models for time-series, financial metrics, and trading activity Implem",
    "salary": "",
    "tags": [
-    "1154 specialized solutions architecture"
+    "quant front office"
    ],
    "region": "Europe",
    "score": 29,
@@ -3926,6 +3935,107 @@
    ]
   },
   {
+   "title": "Technical Product Lead - AI Neobank",
+   "company": "BJAK",
+   "location": "Australia",
+   "url": "https://jobicy.com/jobs/171997-technical-product-lead-ai-neobank",
+   "source": "Jobicy",
+   "remote": true,
+   "posted": "2026-12-26T23:15:20+00:00",
+   "desc": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform…",
+   "salary": "",
+   "tags": [
+    "product & operations"
+   ],
+   "region": "Remote (global)",
+   "score": 28,
+   "matched": [
+    "platform",
+    "ai"
+   ]
+  },
+  {
+   "title": "Technical Product Lead - AI Investing",
+   "company": "BJAK",
+   "location": "Australia",
+   "url": "https://jobicy.com/jobs/171998-technical-product-lead-ai-investing",
+   "source": "Jobicy",
+   "remote": true,
+   "posted": "2026-12-26T23:15:22+00:00",
+   "desc": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform…",
+   "salary": "",
+   "tags": [
+    "product & operations"
+   ],
+   "region": "Remote (global)",
+   "score": 28,
+   "matched": [
+    "platform",
+    "ai"
+   ]
+  },
+  {
+   "title": "Technical Product Lead - AI Stockbroking",
+   "company": "BJAK",
+   "location": "Australia",
+   "url": "https://jobicy.com/jobs/171999-technical-product-lead-ai-stockbroking",
+   "source": "Jobicy",
+   "remote": true,
+   "posted": "2026-12-26T23:15:24+00:00",
+   "desc": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform…",
+   "salary": "",
+   "tags": [
+    "product & operations"
+   ],
+   "region": "Remote (global)",
+   "score": 28,
+   "matched": [
+    "platform",
+    "ai"
+   ]
+  },
+  {
+   "title": "Senior Data Engineer, Datacraft team",
+   "company": "Bloomreach",
+   "location": "Slovakia",
+   "url": "https://jobicy.com/jobs/172052-senior-data-engineer-datacraft-team-2",
+   "source": "Jobicy",
+   "remote": true,
+   "posted": "2026-12-27T02:32:47+00:00",
+   "desc": "Bloomreach is building the world’s premier agentic platform for personalization.We’re revolutionizing how businesses connect with their customers, building and deploying AI agents to personalize the entire customer journey. We're taking autonomous search mainstream, making product discovery more intuitive and conversational for customers, and more profitable for businesses. We’re making conversational shopping a reality, connecting every…",
+   "salary": "",
+   "tags": [
+    "software engineering"
+   ],
+   "region": "Remote (global)",
+   "score": 28,
+   "matched": [
+    "platform",
+    "ai"
+   ]
+  },
+  {
+   "title": "Senior Frontend Engineer - React",
+   "company": "Researchgate",
+   "location": "Berlin",
+   "url": "https://www.arbeitnow.com/jobs/companies/researchgate/senior-frontend-engineer-react-berlin-145815",
+   "source": "Arbeitnow",
+   "remote": false,
+   "posted": "2026-12-27T03:27:32+00:00",
+   "desc": "ResearchGate is the professional network for scientists and researchers. From climate change and emerging diseases to food security and the responsible development of AI, the challenges facing our world are complex. Still, we’re optimistic about the power of millions of scientists working together to tackle them. We provide scientists with the help and support they need by connecting them to the world’s most active scientific community. We've built a platform that gives the world's scientists the tools and services they need to connect, collaborate, and advance their research. Over 25 million members from 193 countries use ResearchGate to share, discover, and discuss research. Objective of the role We're looking for an enthusiastic frontend engineer with the skills and ability to turn great ideas into reality. You should have an in-depth understanding of current web technologies and front-end development, and be passionate about creating a great user experience. Your input will help us grow and maintain our React front-end. Join a team that encourages you to explore, learn, and go beyond, while seeing your work lead to actionable results. Put your creative problem-solving and devel",
+   "salary": "",
+   "tags": [
+    "engineering"
+   ],
+   "region": "Europe",
+   "score": 28,
+   "matched": [
+    "platform",
+    "rag",
+    "ai"
+   ]
+  },
+  {
    "title": "Software Engineer, Caching Infrastructure",
    "company": "OpenAI",
    "location": "San Francisco",
@@ -3945,8 +4055,8 @@
     "distributed",
     "networking",
     "observability",
-    "redis",
-    "ai"
+    "ai",
+    "redis"
    ]
   },
   {
@@ -4067,12 +4177,12 @@
    "matched": [
     "kubernetes",
     "platform",
-    "microservices",
-    "java",
     "docker",
+    "java",
+    "microservices",
     "postgres",
     "llm",
-    "redis"
+    "ai"
    ]
   },
   {
@@ -4127,6 +4237,47 @@
    "matched": [
     "platform",
     "infrastructure",
+    "ai"
+   ]
+  },
+  {
+   "title": "Head of Capital Formation, Platform & Community (m/w/d)",
+   "company": "P3A",
+   "location": "Berlin",
+   "url": "https://www.arbeitnow.com/jobs/companies/p3a/head-of-capital-formation-platform-community-berlin-171230",
+   "source": "Arbeitnow",
+   "remote": false,
+   "posted": "2026-12-26T11:01:01+00:00",
+   "desc": "P3A is a multi-platform operating and investment group building the infrastructure of tomorrow. Entrepreneurial at its core, P3A builds, owns, and backs the companies behind the assets the modern world depends on, bringing long-term capital and deep operational expertise to how critical infrastructure is built, operated, and financed. P3A was founded by serial entrepreneur Jannes Fischer in 2023. Why This Role Room to shape things from day one: You build the platform from the ground up and help decide how it looks and works. Real impact: Your work helps shape how critical infrastructure is financed and built in Europe. Growth with results: Your bonus grows with the investors you win and the partnerships you build. Your Responsibilities Win capital: You approach entrepreneurs, family offices, and private investors and guide them from the first conversation to a long-term relationship. Connect the network: You bring together capital providers, founders, and portfolio companies and create synergies that deliver clear value for everyone involved. Lead the community: You manage the day-to-day of the P3A community across all channels, from the annual Portfolio Day to ongoing exchange. De",
+   "salary": "",
+   "tags": [
+    "public relations",
+    "corporate communication"
+   ],
+   "region": "Europe",
+   "score": 27,
+   "matched": [
+    "platform",
+    "infrastructure"
+   ]
+  },
+  {
+   "title": "Senior Embedded Software Engineer",
+   "company": "Hypersonica",
+   "location": "Munich",
+   "url": "https://www.arbeitnow.com/jobs/companies/hypersonica/senior-embedded-software-engineer-munich-136610",
+   "source": "Arbeitnow",
+   "remote": false,
+   "posted": "2026-12-27T03:27:34+00:00",
+   "desc": "Help Build Europe's Hypersonic Capability At Hypersonica , we’re redefining what’s possible in European defence technology. We exist to deliver speed, resilience, and technological independence at a pace that sets a new standard. We are a small, elite team working on problems that matter, and solving them fast. By joining Hypersonica , you’re not stepping into a predefined role. You’re joining a talent dense environment where every individual shapes the direction of the company. Our philosophy is to hire a small number of exceptional people with broad, deep technical capability, strong judgement, and the ability to operate autonomously. We hire for talent, not rigid boxes. This role represents a business need, but the way it evolves will be shaped by the individual. If you’ve achieved what others said was impossible, or you bring a unique combination of skills that doesn’t fit a traditional mould, we want to hear from you. The work you do here directly contributes to Europe’s technological independence. What you'll do Design, develop, and maintain embedded software that runs close to hardware on flight and ground systems. Implement real time software on Embedded Linux, RTOS, or bar",
+   "salary": "",
+   "tags": [
+    "software"
+   ],
+   "region": "Europe",
+   "score": 27,
+   "matched": [
+    "linux",
     "ai"
    ]
   },
@@ -4231,17 +4382,17 @@
    ]
   },
   {
-   "title": "Software Engineer - Product",
-   "company": "Intonate",
-   "location": "Zurich HQ",
-   "url": "https://www.arbeitnow.ch/jobs/companies/intonate/software-engineer-product-zurich-117351",
+   "title": "Senior Solution Architect",
+   "company": "Blitzy",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/blitzy/senior-solution-architect-london-114",
    "source": "Arbeitnow",
    "remote": false,
-   "posted": "2026-12-24T12:40:18+00:00",
-   "desc": "About Us intonate is redefining how administrative work in healthcare gets done. Not built for clinicians, built with them. Our AI-native platform lets medical professionals move faster, complete administrative tasks more efficiently, and operate with greater precision. We cut through complexity and focus on building end-to-end integrated workflows that operate in sync with the existing healthcare software and hardware landscape. 1000+ organisations and doctors trust us in their day-by-day clinical work life. We've scaled to 3.5M+ patient session per year with a team operating from Switzerland, and continue to expand across Europe. If you're driven by impact, pace, and raising the bar, we'd love to speak with you. The Role We are looking for a strong Software Engineer to join our team and help build the technical foundations of intonate. As an early member of our engineering team, you will have significant technical ownership and autonomy. This is an opportunity to shape our product, architecture, and engineering practices from an early stage. We are looking for engineers who thrive on end-to-end execution, from concept to deployment, in a fast-paced environment. You'll work closel",
+   "posted": "2026-12-26T18:40:13+00:00",
+   "desc": "Blitzy is a Cambridge, MA based AI software development platform on a mission to revolutionize the software development life cycle by autonomously building custom software to unlock the next industrial revolution. We're transforming how enterprises build software, turning enterprise requirements into enterprise grade code with an agentic software development platform that can autonomously execute 80% of the quantum of software development work. We're backed by multiple tier 1 investors, and have proven success as founders of previous start-ups. Our Culture Who we are: Led by two pioneering co-founders we are one of the fastest growing companies in the U.S., creating our own category of enterprise autonomous software development. We automate thousands of hours of software development for our customers, which includes strong representation within the Fortune 500. How we work: We move Blitzy Fast: Time is both our company’s and our clients’ most precious asset. We move quickly and decisively to innovate internally and deliver exceptional software externally. Championship Mindset: We operate like a professional sports team. We win as a team by holding ourselves and each other to high s",
    "salary": "",
    "tags": [
-    "engineering"
+    "customer delivery"
    ],
    "region": "Europe",
    "score": 26,
@@ -4251,102 +4402,23 @@
    ]
   },
   {
-   "title": "Software Engineer - Platform",
-   "company": "Intonate",
-   "location": "Zurich HQ",
-   "url": "https://www.arbeitnow.ch/jobs/companies/intonate/software-engineer-platform-zurich-202223",
+   "title": "Senior Software Engineer, Axon AI",
+   "company": "Axon",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/axon/senior-software-engineer-axon-ai-london-350546",
    "source": "Arbeitnow",
    "remote": false,
-   "posted": "2026-12-24T12:40:18+00:00",
-   "desc": "About Us intonate is redefining how administrative work in healthcare gets done. Not built for clinicians, built with them. Our AI-native platform lets medical professionals move faster, complete administrative tasks more efficiently, and operate with greater precision. We cut through complexity and focus on building end-to-end integrated workflows that operate in sync with the existing healthcare software and hardware landscape. 1000+ organisations and doctors trust us in their day-by-day clinical work life. We've scaled to 3.5M+ patient session per year with a team operating from Switzerland, and continue to expand across Europe. If you're driven by impact, pace, and raising the bar, we'd love to speak with you. The Role We are looking for a strong Software Engineer to join our team and help build the technical foundations of intonate. As an early member of our engineering team, you will have significant technical ownership and autonomy. This is an opportunity to shape our product, architecture, and engineering practices from an early stage. We are looking for engineers who thrive on end-to-end execution, from concept to deployment, in a fast-paced environment. You'll work closel",
+   "posted": "2026-12-26T18:55:24+00:00",
+   "desc": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues with our ecosystem of devices and cloud software. Like our products, we work better together. We connect with candor and care, seeking out diverse perspectives from our customers, communities and each other. Life at Axon is fast-paced, challenging and meaningful. Here, you’ll take ownership and drive real change. Constantly grow as you work hard for a mission that matters at a company where you matter. Your Impact This role is for builders who thrive in 0→1. In Axon’s Global Artificial Intelligence pillar, you’ll build a stealth product with a small team and a big mission: deliver something the market hasn’t seen, and do it with pace. As a Senior Software Engineer I, you’ll lead key areas of the product from concept through launch. You’ll make pragmatic architecture decisions, keep quality high while moving fast, and help the team turn prototypes into a scalable product. &nbsp; This is an AI-native delivery role: AI is a primary lever for how you ship, not an add-on and you have true Product acumen and ability to craft and build",
    "salary": "",
    "tags": [
-    "engineering"
+    "axon evg_r&d"
    ],
    "region": "Europe",
    "score": 26,
    "matched": [
-    "platform",
+    "rag",
     "ai"
-   ]
-  },
-  {
-   "title": "Software Engineer - Product Engineering",
-   "company": "Intonate",
-   "location": "Zurich HQ",
-   "url": "https://www.arbeitnow.ch/jobs/companies/intonate/software-engineer-product-engineering-zurich-235189",
-   "source": "Arbeitnow",
-   "remote": false,
-   "posted": "2026-12-24T12:40:18+00:00",
-   "desc": "About Us intonate is redefining how administrative work in healthcare gets done. Not built for clinicians, built with them. Our AI-native platform lets medical professionals move faster, complete administrative tasks more efficiently, and operate with greater precision. We cut through complexity and focus on building end-to-end integrated workflows that operate in sync with the existing healthcare software and hardware landscape. 1000+ organisations and doctors trust us in their day-by-day clinical work life. We've scaled to 3.5M+ patient session per year with a team operating from Switzerland, and continue to expand across Europe. If you're driven by impact, pace, and raising the bar, we'd love to speak with you. The Role We are looking for a strong Software Engineer to join our team and help build the technical foundations of intonate. As an early member of our engineering team, you will have significant technical ownership and autonomy. This is an opportunity to shape our product, architecture, and engineering practices from an early stage. We are looking for engineers who thrive on end-to-end execution, from concept to deployment, in a fast-paced environment. You'll work closel",
-   "salary": "",
-   "tags": [
-    "engineering"
-   ],
-   "region": "Europe",
-   "score": 26,
-   "matched": [
-    "platform",
-    "ai"
-   ]
-  },
-  {
-   "title": "AI Software Engineer",
-   "company": "Intonate",
-   "location": "Zurich HQ",
-   "url": "https://www.arbeitnow.ch/jobs/companies/intonate/ai-software-engineer-zurich-371332",
-   "source": "Arbeitnow",
-   "remote": false,
-   "posted": "2026-12-24T12:40:18+00:00",
-   "desc": "About Us intonate is redefining how administrative work in healthcare gets done. Not built for clinicians, built with them. Our AI-native platform lets medical professionals move faster, complete administrative tasks more efficiently, and operate with greater precision. We cut through complexity and focus on building end-to-end integrated workflows that operate in sync with the existing healthcare software and hardware landscape. 1000+ organisations and doctors trust us in their day-by-day clinical work life. We've scaled to 3.5M+ patient session per year with a team operating from Switzerland, and continue to expand across Europe. If you're driven by impact, pace, and raising the bar, we'd love to speak with you. The Role We are looking for a strong Software Engineer to join our team and help build the technical foundations of intonate. As an early member of our engineering team, you will have significant technical ownership and autonomy. This is an opportunity to shape our product, architecture, and engineering practices from an early stage. We are looking for engineers who thrive on end-to-end execution, from concept to deployment, in a fast-paced environment. You'll work closel",
-   "salary": "",
-   "tags": [
-    "engineering"
-   ],
-   "region": "Europe",
-   "score": 26,
-   "matched": [
-    "platform",
-    "ai"
-   ]
-  },
-  {
-   "title": "Software Engineer",
-   "company": "Intonate",
-   "location": "Zurich HQ",
-   "url": "https://www.arbeitnow.ch/jobs/companies/intonate/software-engineer-zurich-298234",
-   "source": "Arbeitnow",
-   "remote": false,
-   "posted": "2026-12-24T12:40:18+00:00",
-   "desc": "About Us intonate is redefining how administrative work in healthcare gets done. Not built for clinicians, built with them. Our AI-native platform lets medical professionals move faster, complete administrative tasks more efficiently, and operate with greater precision. We cut through complexity and focus on building end-to-end integrated workflows that operate in sync with the existing healthcare software and hardware landscape. 1000+ organisations and doctors trust us in their day-by-day clinical work life. We've scaled to 3.5M+ patient session per year with a team operating from Switzerland, and continue to expand across Europe. If you're driven by impact, pace, and raising the bar, we'd love to speak with you. The Role We are looking for a strong Software Engineer to join our team and help build the technical foundations of intonate. As an early member of our engineering team, you will have significant technical ownership and autonomy. This is an opportunity to shape our product, architecture, and engineering practices from an early stage. We are looking for engineers who thrive on end-to-end execution, from concept to deployment, in a fast-paced environment. You'll work closel",
-   "salary": "",
-   "tags": [
-    "engineering"
-   ],
-   "region": "Europe",
-   "score": 26,
-   "matched": [
-    "platform",
-    "ai"
-   ]
-  },
-  {
-   "title": "Senior Technical Support Engineer, EMEA",
-   "company": "Horizon3.ai",
-   "location": "UK",
-   "url": "https://jobicy.com/jobs/171699-senior-technical-support-engineer-emea-2",
-   "source": "Jobicy",
-   "remote": true,
-   "posted": "2026-12-26T02:21:23+00:00",
-   "desc": "Get to Know Us Horizon3 is a fast-growing, remote cybersecurity company dedicated to the mission of enabling organizations to proactively find, fix and verify exploitable attack vectors before criminals exploit them. Our flagship product, the NodeZeroTM platform, delivers production-safe autonomous pentests and other key assessment operations that scale across the largest internal, external, cloud, and…",
-   "salary": "",
-   "tags": [
-    "technical support"
-   ],
-   "region": "Remote (global)",
-   "score": 26,
-   "matched": [
-    "platform"
    ]
   },
   {
@@ -4437,6 +4509,21 @@
    ]
   },
   {
+   "title": "Sr. Software Engineer I",
+   "company": "Samsara",
+   "location": "Remote - US",
+   "url": "https://www.samsara.com/company/careers/roles/7985175?gh_jid=7985175",
+   "source": "Greenhouse · samsara",
+   "remote": true,
+   "posted": "2026-12-16T12:22:19-05:00",
+   "desc": "",
+   "salary": "",
+   "tags": [],
+   "region": "Remote (global)",
+   "score": 25,
+   "matched": []
+  },
+  {
    "title": "Software Engineer II",
    "company": "Samsara",
    "location": "Remote - US",
@@ -4494,26 +4581,6 @@
    ]
   },
   {
-   "title": "Lead Engineer (gn) @ AI Venture, Berlin",
-   "company": "atlantic.vc",
-   "location": "Berlin, Berlin, Germany",
-   "url": "https://www.arbeitnow.com/jobs/companies/atlanticvc/lead-engineer-gn-at-ai-venture-berlin-476249",
-   "source": "Arbeitnow",
-   "remote": false,
-   "posted": "2026-12-26T03:31:37+00:00",
-   "desc": "About the Venture We are building AI infrastructure. Our pre-seed funding is secured, there is early customer demand and the product is already in production. We are now looking for a Lead Engineer to build the core of the product with us, set the technical direction and grow the engineering team. About the Role As Lead Engineer, you will spend most of your time building. At least 80% of your week is hands-on coding on our core systems. The rest goes into setting the technical direction, leading a team of 2 engineers and helping us hire as the team grows. We are an AI-native engineering team, with agentic engineering at the centre of how we write, review and ship code. Coding agents such as Claude Code are the default way we build software, not an add-on. We are at a very early stage. Many of the important technical decisions are still ahead, and you will be one of the people making them. What You’ll Do Write code every day and contribute directly to our core systems, from APIs to cloud infrastructure Set the technical direction with the founding team, from architecture to build-vs-buy decisions Lead and support our team of 2 engineers, review their work and set high engineering st",
-   "salary": "",
-   "tags": [
-    "portfolio company"
-   ],
-   "region": "Europe",
-   "score": 25,
-   "matched": [
-    "infrastructure",
-    "ai"
-   ]
-  },
-  {
    "title": "Enterprise Systems Principal",
    "company": "The Exploration Company",
    "location": "Munich",
@@ -4550,6 +4617,25 @@
    "score": 25,
    "matched": [
     "ai"
+   ]
+  },
+  {
+   "title": "Senior Frontend Engineer / Technical Lead",
+   "company": "Athora Netherlands",
+   "location": "Amsterdam, Noord-Holland, Nederland",
+   "url": "https://www.arbeitnow.nl/jobs/companies/athora-netherlands/senior-frontend-engineer-technical-lead-amsterdam-192036",
+   "source": "Arbeitnow",
+   "remote": false,
+   "posted": "2026-12-26T09:31:33+00:00",
+   "desc": "Wil jij niet alleen bouwen aan frontendoplossingen, maar ook richting geven aan hoe we onze websites en digitale platformen de komende jaren ontwikkelen? Wat je over ons moet weten? Wij zijn Athora Netherlands, een verzekeringsbedrijf met de bekende merken Zwitserleven en Reaal. Wij houden ons voornamelijk bezig met pensioenen en levensverzekeringen op de Nederlandse markt. Dat doen wij als onderdeel van een Europese groep met vestigingen in Ierland, het Verenigd Koninkrijk, België, Duitsland en Italië. Wij zijn een sterk bedrijf met ruim één miljoen klanten en wij willen de komende jaren doorgroeien tot een van de belangrijkste spelers in de snel veranderende pensioenmarkt. Daarom zoeken wij mensen die niet terugdeinzen voor verandering, die van aanpakken weten, die de ambitie hebben om resultaten neer te zetten en die daarom het beste uit zichzelf en hun team weten te halen. Slimmer samen, noemen wij dat. Wat ga je doen? Voor ons Websites & Portals Platform team zoeken we een ervaren frontend engineer die technisch leiderschap combineert met sterke hands-on kennis van Angular. Iemand die vooruitkijkt, een frontend visie en roadmap kan neerzetten en andere teams kan meenemen in de",
+   "salary": "",
+   "tags": [
+    "technology"
+   ],
+   "region": "Europe",
+   "score": 25,
+   "matched": [
+    "platform"
    ]
   },
   {
@@ -4714,6 +4800,26 @@
    ]
   },
   {
+   "title": "Senior Payload Integration Engineer - UGV Platforms  (m/f/d)",
+   "company": "Quantum-Systems GmbH",
+   "location": "München, Bayern, Germany",
+   "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/senior-payload-integration-engineer-ugv-platforms-munchen-472025",
+   "source": "Arbeitnow",
+   "remote": false,
+   "posted": "2026-12-27T06:31:36+00:00",
+   "desc": "Join Quantum-Systems and help bring autonomous ground systems into real-world operations. As Senior Payload Integration Engineer, you will own the payload integration across our UGV platforms: the electrical, electronic, and mechanical integration of a wide range of mission payloads into our own Mandrill UGV and partner vehicle platforms. Your goal is a payload-agnostic platform with scalable, reusable interfaces instead of one-off solutions, so we can adapt quickly to evolving mission needs without redesigning the vehicle for every new configuration. This is a senior individual contributor role with real ownership. You drive the integration architecture end to end, from interface definition through bring-up and commissioning to the point where the complete E/E system is proven to work on the vehicle. You will work at the intersection of vehicle hardware, autonomy and MOSAIC orchestration software, mechanical engineering, suppliers, and manufacturing. What is your Day to Day Mission: Payload Integration Architecture and Ownership Define and own the electrical, electronic, and mechanical integration concept for various payloads across our UGV platforms, ensuring scalable and reusabl",
+   "salary": "",
+   "tags": [
+    "software"
+   ],
+   "region": "Europe",
+   "score": 24,
+   "matched": [
+    "platform",
+    "ai"
+   ]
+  },
+  {
    "title": "Senior Business Value Engineer | UK | Remote ",
    "company": "Grafana Labs",
    "location": "United Kingdom (Remote)",
@@ -4766,8 +4872,8 @@
    "score": 23,
    "matched": [
     "platform",
-    "ai",
-    "rag"
+    "rag",
+    "ai"
    ]
   },
   {
@@ -4851,21 +4957,6 @@
    "matched": []
   },
   {
-   "title": "Staff Application Security Engineer",
-   "company": "Samsara",
-   "location": "Remote - DC",
-   "url": "https://www.samsara.com/company/careers/roles/8205139?gh_jid=8205139",
-   "source": "Greenhouse · samsara",
-   "remote": true,
-   "posted": "2026-12-16T12:21:47-05:00",
-   "desc": "",
-   "salary": "",
-   "tags": [],
-   "region": "Remote (global)",
-   "score": 23,
-   "matched": []
-  },
-  {
    "title": "Senior Software Engineer - Autonomous Ops & Maintenance (ATOM)",
    "company": "Datadog",
    "location": "Paris, France",
@@ -4920,36 +5011,6 @@
    "source": "Greenhouse · gitlab",
    "remote": true,
    "posted": "2026-12-22T11:46:30-05:00",
-   "desc": "",
-   "salary": "",
-   "tags": [],
-   "region": "Remote (global)",
-   "score": 23,
-   "matched": []
-  },
-  {
-   "title": "Senior Support Engineer",
-   "company": "GitLab",
-   "location": "Remote, South Korea",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8692880002",
-   "source": "Greenhouse · gitlab",
-   "remote": true,
-   "posted": "2026-12-22T11:46:30-05:00",
-   "desc": "",
-   "salary": "",
-   "tags": [],
-   "region": "Remote (global)",
-   "score": 23,
-   "matched": []
-  },
-  {
-   "title": "Senior Solutions Architect",
-   "company": "GitLab",
-   "location": "Remote, South Korea",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8783485002",
-   "source": "Greenhouse · gitlab",
-   "remote": true,
-   "posted": "2026-12-22T11:46:35-05:00",
    "desc": "",
    "salary": "",
    "tags": [],
@@ -5067,67 +5128,6 @@
    "matched": []
   },
   {
-   "title": "Software Tester (m/w/d)",
-   "company": "MY Humancapital GmbH",
-   "location": "Munich",
-   "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/software-tester-munich-80317",
-   "source": "Arbeitnow",
-   "remote": false,
-   "posted": "2026-12-25T18:00:51+00:00",
-   "desc": "Für unser Partnerunternehmen in München suchen wir Sie zum nächstmöglichen Zeitpunkt als Software Tester (m/w/d) . Freuen Sie sich auf ein engagiertes Team, das gemeinsam an anspruchsvollen Projekten arbeitet. Aufgaben Als Software Tester (m/w/d) planen und führen Sie manuelle und automatisierte Tests durch Dabei analysieren Sie Anforderungen und leiten daraus strukturierte Testfälle ab Sie entwickeln und pflegen Testkonzepte sowie automatisierte Tests Die Erfassung, Beschreibung und Weiterverfolgung von Softwarefehlern gehört zu Ihrem Aufgabenbereich Darüber hinaus arbeiten Sie eng mit der Entwicklung an der Qualitätsverbesserung zusammen Anforderungen Sie haben ein abgeschlossenes Studium, wie Informatiker (m/w/d), Softwareentwickler (m/w/d) oder Wirtschaftsinformatiker (m/w/d) Idealerweise haben Sie bereits Erfahrung als Software Tester (m/w/d) oder Test Engineer (m/w/d) gesammelt Sie bringen Kenntnisse in Programmiersprachen wie Java, C++ oder Python mit Sichere Kenntnisse in Deutsch und Englisch bringen Sie mit Teamgeist, kommunikative Stärke und eine sorgfältige Arbeitsweise zeichnen Sie aus Benefits Work-Life-Balance : Eine gesunde Work-Life-Balance wird großgeschrieben, sod",
-   "salary": "",
-   "tags": [
-    "quality assurance",
-    "inspection"
-   ],
-   "region": "Europe",
-   "score": 23,
-   "matched": [
-    "python",
-    "java"
-   ]
-  },
-  {
-   "title": "Product Engineer - AI Investing",
-   "company": "BJAK",
-   "location": "Australia",
-   "url": "https://jobicy.com/jobs/171667-product-engineer-ai-investing-2",
-   "source": "Jobicy",
-   "remote": true,
-   "posted": "2026-12-25T23:21:46+00:00",
-   "desc": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform…",
-   "salary": "",
-   "tags": [
-    "product & operations"
-   ],
-   "region": "Remote (global)",
-   "score": 23,
-   "matched": [
-    "platform",
-    "ai"
-   ]
-  },
-  {
-   "title": "Product Engineer - AI Neobank",
-   "company": "BJAK",
-   "location": "Australia",
-   "url": "https://jobicy.com/jobs/171669-product-engineer-ai-neobank-2",
-   "source": "Jobicy",
-   "remote": true,
-   "posted": "2026-12-25T23:21:49+00:00",
-   "desc": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform…",
-   "salary": "",
-   "tags": [
-    "product & operations"
-   ],
-   "region": "Remote (global)",
-   "score": 23,
-   "matched": [
-    "platform",
-    "ai"
-   ]
-  },
-  {
    "title": "Lead Software Architect im Bereich Healthcare / GKV (m/w/d)",
    "company": "virtual7 GmbH",
    "location": "Homeoffice",
@@ -5212,25 +5212,6 @@
    "score": 22,
    "matched": [
     "site reliability",
-    "ai",
-    "rag"
-   ]
-  },
-  {
-   "title": "Forward Deployed Engineer - ML (London)",
-   "company": "Modal",
-   "location": "London",
-   "url": "https://jobs.ashbyhq.com/modal/053ff040-7701-40fb-b349-2f8ea5f870d6",
-   "source": "Ashby · modal",
-   "remote": false,
-   "posted": "2026-11-06T21:24:50.925+00:00",
-   "desc": "About Us: AI needs a new infrastructure layer. We're building it at Modal. Every era of computing brought new workloads that previous infrastructure couldn't support: mainframes, databases, and the cloud. Each time, the company that rebuilt the layer underneath defined the decade. AI is no different, except it touches everything instead of one slice, and the window to build the layer underneath it is open right now. Our customers include category-defining companies like Ramp , Cognition, DoorDash, and Suno. They rely on Modal for instant GPU access, sub-second container starts, and native storage, so it's simple to serve low-latency inference, fine-tune models, and access production-ready sandboxes at scale. We've passed $1B in annualized run rate, up 15x from a year ago. In October 2026 we raised a $750M Series D led by Accel at a $15.75B valuation. Our team includes creators of popular open-source projects (e.g., Seaborn , Luigi ), academic researchers, international olympiad medalists, and experienced engineering and product leaders with decades of experience. The Role: We’re looking for Forward Deployed ML Engineers who want to work at the intersection of deep technical work an",
-   "salary": "",
-   "tags": [],
-   "region": "Europe",
-   "score": 22,
-   "matched": [
-    "infrastructure",
     "rag",
     "ai"
    ]
@@ -5340,6 +5321,66 @@
    "score": 22,
    "matched": [
     "platform",
+    "ai"
+   ]
+  },
+  {
+   "title": "Senior PHP Backend Developer",
+   "company": "SHIFTBASE B.V.",
+   "location": "Zoetermeer, Zuid-Holland, Netherlands",
+   "url": "https://www.arbeitnow.nl/jobs/companies/shiftbase-bv/senior-php-backend-developer-zoetermeer-357604",
+   "source": "Arbeitnow",
+   "remote": false,
+   "posted": "2026-12-26T09:31:39+00:00",
+   "desc": "About Shiftbase At Shiftbase, we build workforce software that helps people get work done. Thousands of teams across Europe rely on our platform every day to plan work, track time, and manage leave, freeing them from unnecessary admin so they can focus on what matters and what sparked their business. As we continue to grow in customers, usage and product ambition, the demands on our platform grow with us. Our backend needs to scale in quality, reliability and speed of change . That’s why we’re investing heavily in modernising our platform, building a foundation that allows us to move faster, deliver better experiences, and support the next phase of Shiftbase’s growth. About the role: As a Senior Backend Engineer, you are a key driver of both product delivery and platform modernisation. You work on the core of our backend, improving reliability, performance and scalability, with the explicit goal of turning Shiftbase from a platform people enjoy into a platform they love. You help evolve a mature monolithic codebase into a more modular, testable and future-proof architecture. By modernising the foundation of the product, you directly enable better user experiences, faster iteration ",
+   "salary": "",
+   "tags": [
+    "it / engineering"
+   ],
+   "region": "Europe",
+   "score": 22,
+   "matched": [
+    "platform"
+   ]
+  },
+  {
+   "title": "Support Engineer I | UK",
+   "company": "ExtraHop",
+   "location": "UK",
+   "url": "https://jobicy.com/jobs/172063-support-engineer-i-uk-2",
+   "source": "Jobicy",
+   "remote": true,
+   "posted": "2026-12-27T03:37:01+00:00",
+   "desc": "At ExtraHop, we’re on a mission to protect and empower the connected enterprise. We reveal what is happening in the very infrastructure that sustains businesses, lives, and communities, and ensure the integrity of networks, data, systems, and processes. Organizations rely on ExtraHop to provide visibility into the cyber threats, vulnerabilities, and network performance issues that…",
+   "salary": "",
+   "tags": [
+    "technical support"
+   ],
+   "region": "Remote (global)",
+   "score": 22,
+   "matched": [
+    "infrastructure",
+    "ai"
+   ]
+  },
+  {
+   "title": "Forward Deployed Engineer - ML (London)",
+   "company": "Modal",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/modal/forward-deployed-engineer-ml-london-326418",
+   "source": "Arbeitnow",
+   "remote": false,
+   "posted": "2026-12-27T03:40:15+00:00",
+   "desc": "About Us: AI needs a new infrastructure layer. We're building it at Modal. Every era of computing brought new workloads that previous infrastructure couldn't support: mainframes, databases, and the cloud. Each time, the company that rebuilt the layer underneath defined the decade. AI is no different, except it touches everything instead of one slice, and the window to build the layer underneath it is open right now. Our customers include category-defining companies like Ramp , Cognition, DoorDash, and Suno. They rely on Modal for instant GPU access, sub-second container starts, and native storage, so it's simple to serve low-latency inference, fine-tune models, and access production-ready sandboxes at scale. We've passed $1B in annualized run rate, up 15x from a year ago. In October 2026 we raised a $750M Series D led by Accel at a $15.75B valuation. Our team includes creators of popular open-source projects (e.g., Seaborn , Luigi ), academic researchers, international olympiad medalists, and experienced engineering and product leaders with decades of experience. The Role: We’re looking for Forward Deployed ML Engineers who want to work at the intersection of deep technical work an",
+   "salary": "",
+   "tags": [
+    "engineering department"
+   ],
+   "region": "Europe",
+   "score": 22,
+   "matched": [
+    "infrastructure",
+    "rag",
     "ai"
    ]
   }
